@@ -1,0 +1,46 @@
+# Changelog
+
+Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/` folder; the build number is in About and in the Network window.
+
+## Build 35 (overnight test run)
+_Filled in at the end of the overnight full test run (see the bottom of this section)._
+
+## Build 34: Ethernet fix
+- **Fixed:** the wired Realtek Ethernet chip (10ec:8136) was not found ("no network adapter found"). The kernel log showed the Ethernet driver (r8169) failing with error -49 because its PHY driver (`realtek`) was loaded after it. The PHY driver now loads first, and after all network drivers are loaded the OS asks the kernel to retry every network card that has no driver.
+
+## Build 33: keyboard and pointer
+- **Fixed:** extra mouse arrows left on screen while dragging a scroll bar (the window was redrawn while the pointer was drawn, so a copy of the arrow stayed behind). Paint had the same bug.
+- **Added:** number pad. Digits and `. + - * /` type while Num Lock is on; with Num Lock off the pad moves like arrows, Home, End, Page Up/Down, Insert, Delete. Keypad Enter works.
+- **Fixed:** Caps Lock and Num Lock lights now follow the keys (the OS reads keys raw, so it has to set the lights itself).
+
+## Build 32: update progress
+- **Added:** a box with the current step and a progress bar while an update installs from a stick, over the wallpaper. (The screen is set up first, because the update runs before the desktop is drawn.)
+
+## Build 31 and 29-30 (internal builds)
+- Test and tooling builds; no user-visible changes beyond the above.
+
+## Build 28
+- **Fixed:** the "New drive" popup could be lost if a drive was noticed while the login screen was showing. It now waits for the desktop.
+
+## Build 27
+- **Added:** `dmesg [word]` in the Terminal: shows the kernel log (network and driver lines by default). This is how the Ethernet problem was found.
+- **Fixed:** the "Drivers: N loaded, M failed" line counted 0 after an update restart (the drivers had loaded before the restart). Already-loaded drivers now count as loaded, and a missing driver list is reported.
+
+## Build 26: Raziel antivirus
+- **Added:** Raziel, a basic antivirus (Start menu, top item; Terminal `raziel`). Scans the data disk for the EICAR test file, destructive and hidden scripts, programs disguised as documents, USB autorun files; notes Windows programs. Can quarantine or delete. Browser downloads are checked automatically.
+
+## Build 25: drives
+- **Added:** "New drive" window. When no data disk is attached and a USB drive is plugged in, it offers to format it and use it as the data disk (erases only that drive; never the boot stick or an internal disk). A drive that already is an Angelic data disk is used as it is.
+
+## Build 24
+- **Added:** draggable scroll bars in the Device Manager and the Empyrean browser.
+- **Added:** tap to click on touchpads (a quick one-finger tap).
+- **Added:** `net` in the Terminal ends with the driver count and the names of any drivers that failed to load.
+- **Fixed:** the network test expected an old "https needs ..." message (stale since TLS was added).
+
+## Builds 22-23
+- **Added:** Device Manager (Start > Devices): processor, memory, PCI, USB, disks, network, sound, input, display and power; drivers missing are flagged.
+- **Added:** updates can carry kernel modules and firmware (extras), so new drivers do not need a new ISO and a reflash.
+- **Fixed:** touchpad jumping to the screen centre after lifting a finger; windows disappearing and flicker in Paint on real hardware (the screen is now double buffered).
+- **Added:** auto-updater and Network window; default update address is this repository's `updates/` folder.
+- **Added:** Empyrean web browser (simple pages, history, downloads).
