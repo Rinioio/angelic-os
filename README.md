@@ -50,7 +50,8 @@ firmware inside updates with a crash guard, version and build number shown on th
 2. **Installer:** put the OS on a hard disk, so the boot files can be updated too (today the kernel and GRUB change only with a new ISO).
 3. **Custom small kernel:** the Ubuntu kernel is about 85 MB in RAM; the goal is 250 MB total and 100 MB idle.
 4. **Browser:** JavaScript, pictures, forms, tabs, bookmarks. Today it is a reader for simple pages.
-5. **Touchpad:** tap to click, two-finger scroll.
+5. **Touchpad:** two-finger scroll (tap to click shipped in build 24, waiting for a real-laptop check).
+9. **Sleep mode** (requested): a Start menu entry and lid-close that suspend to RAM (`/sys/power/state`), wake on key or lid, and a screen lock on wake. The kernel supports it; it needs real-laptop testing because QEMU cannot show whether wake works.
 6. **Angel:** reminders and timers, a bundled real language model (optional, big), more skills.
 7. **Real-hardware testing:** battery accuracy, touchpad speed, GitHub updates over the real internet, other laptops.
 8. **Security:** updates are signed, but there are no user accounts or file permissions. The login password is a lock screen, not a
