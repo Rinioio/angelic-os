@@ -2,6 +2,10 @@
 
 Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/` folder; the build number is in About and in the Network window.
 
+## Build 36 (2026-12-12)
+- **Sleep mode:** Start menu "Sleep" (top of the menu), lid close, and the keyboard sleep key lock the desktop, save to disk and suspend the machine. Waking shows the login screen and redraws the whole screen. Tested in the emulator (real suspend and wake).
+- **SD card slot support:** the laptop's built-in card reader (Realtek RTS5227) and SD card drivers are now loaded (shipped inside the update), and a card in the slot gets the same "New drive" offer as a USB drive. An SD card with an update file can be used for updates. Tested with an emulated card reader; not yet tried on the real laptop.
+
 ## Overnight test run (2026-12-12, no new build needed)
 Full suite (all 36 original steps) plus every test added since build 21, on the build 34 code.
 - **Result:** everything passed except two out-of-date tests. No bug in the OS was found, so **build 34 is still the newest build**.
