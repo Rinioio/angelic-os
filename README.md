@@ -31,7 +31,7 @@ Everything has a test that boots the OS in QEMU and drives it with simulated key
 menu, Alt+Tab, clipboard (Ctrl+C/X/V), time zone, login password, volume.
 
 **Apps:** Settings, About, Notepad, Calculator, Terminal (about 30 commands), Files (file explorer), Paint, Music Player,
-Task Manager, Volume, Battery (charge, estimated time left, health, temperature), Network, and **Empyrean**, a web browser
+Task Manager, Device Manager (all hardware found, with missing drivers flagged), Volume, Battery (charge, estimated time left, health, temperature), Network, and **Empyrean**, a web browser
 (HTML subset: headings, links, lists, pre, bold/italic; no JavaScript, no pictures; downloads files).
 
 **Angel:** chat window, keyword skills (open apps, notes, time...), fuzzy matching, teachable skills, memories on disk with a size
