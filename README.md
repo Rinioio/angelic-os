@@ -53,6 +53,7 @@ firmware inside updates with a crash guard, version and build number shown on th
 3. **Custom small kernel:** the Ubuntu kernel is about 85 MB in RAM; the goal is 250 MB total and 100 MB idle.
 4. **Browser:** JavaScript, pictures, forms, tabs, bookmarks. Today it is a reader for simple pages.
 5. **Touchpad:** two-finger scroll (tap to click shipped in build 24, waiting for a real-laptop check).
+10. **Raziel definitions** (requested): download a signed, daily-refreshed list of known-malware SHA-256 hashes (MalwareBazaar from abuse.ch, needs a free Auth-Key; check their terms before redistributing) through the Network window's update address, verify the signature, and have Raziel hash files and look them up. Maybe URLhaus (bad web addresses) for the browser, and ClamAV later if it fits in RAM. Catches only exact known samples, mostly Windows malware. Needs a scheduled task for the daily refresh.
 9. **Sleep mode** (requested): a Start menu entry and lid-close that suspend to RAM (`/sys/power/state`), wake on key or lid, and a screen lock on wake. The kernel supports it; it needs real-laptop testing because QEMU cannot show whether wake works.
 6. **Angel:** reminders and timers, a bundled real language model (optional, big), more skills.
 7. **Real-hardware testing:** battery accuracy, touchpad speed, GitHub updates over the real internet, other laptops.
