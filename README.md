@@ -4,7 +4,7 @@ A hobby operating system built from very small, tested parts. It boots from a US
 shows a login splash with **Angel**, a built-in virtual assistant, and runs a small graphical desktop.
 
 It is not a new kernel. It runs on the Linux kernel (Ubuntu 6.8.0, with a few drivers as modules) and replaces everything above
-it: the single program `/init` (written in C, about 15,000 lines) **is** the whole desktop and all the apps. There is no
+it: the single program `/init` (written in C, about 16,000 lines) **is** the whole desktop and all the apps. There is no
 shell, no package manager, no systemd: one static program that starts as PID 1.
 
 **Status: a working prototype.** It boots in QEMU and VirtualBox and on one real laptop (HP, UEFI), about 30 MB ISO, about
