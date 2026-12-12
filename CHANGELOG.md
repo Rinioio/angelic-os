@@ -2,8 +2,14 @@
 
 Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/` folder; the build number is in About and in the Network window.
 
-## Build 35 (overnight test run)
-_Filled in at the end of the overnight full test run (see the bottom of this section)._
+## Overnight test run (2026-12-12, no new build needed)
+Full suite (all 36 original steps) plus every test added since build 21, on the build 34 code.
+- **Result:** everything passed except two out-of-date tests. No bug in the OS was found, so **build 34 is still the newest build**.
+- **Test fixes (not OS changes):**
+  - The Tasks test counted windows; it expected 16 and now there are 18 (Device Manager, New drive, Raziel were added). Updated.
+  - The browser unit test did not link after downloads started being scanned by Raziel. Added stand-ins for the two Raziel functions.
+- **Extra checks:** the Raziel scanner (including clicks and drawing) and the Device Manager scroll-drag code were also run under AddressSanitizer and UndefinedBehaviorSanitizer with files that cross a block edge and tiny or odd-sized windows. No memory or undefined-behaviour errors.
+- **Not covered by any test (QEMU cannot do these):** touchpad tap-to-click, keyboard lights, the real Realtek Ethernet fix, the card reader, battery readings, real HTTPS from inside the OS to GitHub.
 
 ## Build 34: Ethernet fix
 - **Fixed:** the wired Realtek Ethernet chip (10ec:8136) was not found ("no network adapter found"). The kernel log showed the Ethernet driver (r8169) failing with error -49 because its PHY driver (`realtek`) was loaded after it. The PHY driver now loads first, and after all network drivers are loaded the OS asks the kernel to retry every network card that has no driver.
