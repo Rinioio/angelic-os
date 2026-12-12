@@ -44,6 +44,8 @@ size choice, the OS formats a blank data disk itself, hardware variety tests (di
 **Updates and network:** signed updates, auto-updater (Network window), update on a USB stick, download from this repo, drivers and
 firmware inside updates with a crash guard, version and build number shown on the splash and in `ver`.
 
+- **Raziel** (basic antivirus): scans the data disk for the EICAR test file, destructive/hidden scripts and disguised programs, flags Windows .exe files, can quarantine or delete, and checks browser downloads. A small signature scanner; new signatures ship with updates.
+
 ## What still needs to be added
 
 1. **WiFi** (the next big one): drivers, firmware for the laptop's chip, a WPA2 login, and a screen to choose a network.
