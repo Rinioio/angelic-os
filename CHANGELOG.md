@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 55 (2026-12-12)
+- **Pictures in the browser (Empyrean):** JPEG, PNG, GIF (first frame) and BMP pictures now show on web pages. They load one after another after the page appears, wide ones are shrunk to fit, linked pictures are still clickable, and a picture that fails (or is WebP/SVG, not supported yet) shows its description text. Pictures are decoded by a separate helper process, so a damaged or malicious picture cannot crash the desktop. Skipped on the smallest memory tier. Tested in the emulator with a local web server (good, shrunk, junk and missing pictures) and with host tests of the decoder.
+- **Browser and desktop lag fixed:** every change used to repaint all open windows (and re-lay-out the whole web page, even for the clock tick). Now only the window that changed is repainted when it is already on top, and scroll-bar drags are applied at most every 25 ms. This is what made the CPU jump to 45% with the browser open.
+- All web requests now go one at a time (the page, its pictures and the updater share the TLS settings).
+- Credits: picture decoding uses stb_image (public domain / MIT) by Sean Barrett.
+
 ## Build 53 (2026-12-12)
 - **Tidier Start menu:** the long list is now five rows: **Apps** (Empyrean, Files, Notepad, Calculator, Paint, Music, Terminal, Angel), **System** (Settings, Devices, Monitor, Raziel, Tasks, Volume, About), Lock, Sleep and Shut down. Apps and System open a list beside the menu. Apps hidden by a low memory tier still disappear from the lists, and a folder with nothing left disappears.
 - Updated about 50 test scripts to the new menu positions and ran the desktop, apps and Angel test groups: all passed.
