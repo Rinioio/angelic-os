@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 85 (2026-12-13)
+- Browser videos now have SOUND. The audio track (AAC, Vorbis, Opus, MP3) is decoded next to the picture and played through the sound card, kept in step with the picture; pausing or jumping silences it at once.
+- New Snd/Off button between the play button and the seek bar to mute the video. Angel's voice and the music player still get the card first.
+
 ## Build 84 (2026-12-13)
 - **Five more games** on a second page of the Games menu (Tab or the Page button; press 1-5 on that page): **Solitaire** (Klondike: click a card then where it goes, click the stock to deal, click a top card twice to send it to its foundation), **Sudoku** (every puzzle has exactly one solution; click a square and type 1-9, or use the number buttons), **Space Invaders** (Left/Right, Space to fire, waves get faster), **Lights Out** and the **Sliding Puzzle** (click a tile or use the arrow keys). Fewest-moves bests and wins are saved on the data disk. That makes 13 games.
 
