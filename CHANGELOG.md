@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 81 (2026-12-13)
+- **Games.** A new Games window (Start > Apps > Games) with four built-in games that run right in the OS, no web needed: **Snake**, **Minesweeper**, **Tetris** and **2048**. Pick one by clicking or pressing 1-4; Esc goes back to the menu, N starts over, P pauses. Arrow keys (or WASD) play; Tetris uses Up to turn and Space to drop; Minesweeper opens squares with a click and places flags with the Flag button or the F key. Best scores are kept on the data disk.
+
 ## Build 78 (2026-12-13)
 - **Videos in the Empyrean browser.** Pages with a video (MP4 or WebM: H.264, VP8, VP9) now show a video box. Click it to play or pause; a bar under it shows how much is played (blue) and how much is downloaded (green) and you can click the bar to jump. A link straight to a .mp4 or .webm file opens in a little player page. No sound yet.
 - **Video buffer slider** in the browser's status bar (shown on pages with a video), like the picture one: [-] bar [+] sets how much memory the downloaded video may use (8 to 128 MB, remembered). If a video is bigger than the buffer it stops downloading, says "Video buffer full: press + below for more", and fetches the rest when you press +.
