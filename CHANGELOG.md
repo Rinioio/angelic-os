@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 65 (2026-12-13)
+- Uriel: the real-size estimate for fake drives is now right when the extra data bounces around (the real 965 MB stick reported "about 1 MB" instead of about 503 MB). The damage start point is used when nearly everything after it is wrong.
+- Uriel: overall progress no longer goes past 100%, and the counters fit in the window.
+
 ## Build 64 (2026-12-13)
 - **Uriel, a disk checker (Start > System > Uriel, or Terminal `uriel`).** Tests a USB stick or SD card byte by byte: every 4 KB block gets its own pattern, is read back and compared, then the same with every bit inverted, then read once more. It catches fake capacity (and works out the real size), unreadable or bad blocks, stuck bits and bits that flip between reads, and gives a verdict: GENUINE, FAKE CAPACITY or FAILING. It shows progress, speed and time left, and can be cancelled.
 - It only ever lists USB sticks and SD cards (never the boot disc or an internal disk), asks before erasing, and leaves a genuine drive blank so the New drive window offers it as a data disk.
