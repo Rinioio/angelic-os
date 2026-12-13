@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 69 (2026-12-13)
+- **Zip and unzip.** Make standard .zip files (they open on Windows, macOS and Linux) and unpack them. In the Files window the fourth button is now **Zip** (or **Unzip** when a .zip is selected, **Cancel** while it works; key F8): it packs the selected file or folder into a new .zip next to it, or unpacks a .zip into a new folder named after it. Terminal: `zip OUT.zip FILE_OR_FOLDER...`, `unzip FILE.zip [FOLDER]`, `zipstatus`. Big jobs run in the background with progress.
+- Unpacking is careful: it never writes outside its new folder, never overwrites anything, checks every file's checksum, refuses password-protected zips and zip bombs, skips links, and gives files no run permission. Already-compressed files (pictures, music, zips) are stored as they are.
+- The Files window's Refresh button is gone (F5 still works, and the list refreshes by itself).
+
 ## Build 67 (2026-12-13)
 - **Video login screen.** The login screen now plays the angel animation (a 6-second loop, 12 frames a second) on the left, with the title and the password box on the right. It only runs while the login screen is up (also when you lock the desktop) and stops when you log in. Costs about 1.6 MB for the video built into the OS.
 
