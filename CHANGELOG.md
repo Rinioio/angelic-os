@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 57 (2026-12-13)
+- **Safety fix:** the data disk is now only ever a blank drive or a drive we formatted ourselves (label ANGEL). Before, any disk with a Linux file system could be picked up and written to, which damaged one on the old PC. Other people's disks are ignored and never touched.
+- The kernel's own messages no longer print over the desktop (only emergencies do).
+- The data disk is mounted so that it goes read-only if it reports errors.
+
 ## Build 56 (2026-12-13)
 - **Picture buffer:** the browser's status bar has a gauge `[-] [bar] [+]` showing how much memory decoded pictures use and the limit. `-` and `+` change the limit (4, 8, 16, 32 or 64 MB, never more than a quarter of the RAM) and it is remembered on the data disk. The bar turns amber, then red when nearly full. Pictures that do not fit say "picture buffer full: press +", and raising the limit fetches just those. Tested in the emulator (limit 4 MB: 4 of 8 pictures load, raising it loads the rest).
 
