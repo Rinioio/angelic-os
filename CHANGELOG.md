@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 88 (2026-12-13)
+- Empyrean browser: better DOWNLOADS. The status bar shows the file name, percent and size while it downloads, and a blue progress line runs under the buttons.
+- A file with a name that already exists is saved as name-1, name-2... instead of overwriting.
+- New Downloads page (about:downloads, linked from the home page and from every download message): lists saved files with sizes and a delete link.
+
 ## Build 86 (2026-12-13)
 - Empyrean browser: TABS. New buttons in the bar: [+] new tab, [*] bookmark or un-bookmark this page, [B] the bookmark list (each entry has a remove link). With two or more tabs a tab strip appears; click a tab to switch, its x to close (up to 6 tabs).
 - Bookmarks are saved on the data disk (/data/browser_bookmarks); without a data disk they last until shutdown.
