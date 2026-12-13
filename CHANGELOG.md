@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 96 (2026-12-13)
+- Browser JavaScript: fetch() and XMLHttpRequest work for GET requests (text, JSON, status codes, failures). Page scripts can load data after the page is shown and redraw. Other request types (POST) report a network error for now.
+
 ## Build 94 (2026-12-13)
 - Browser JavaScript: clicks, keys and timers now reach the page's scripts. Things with onclick or click listeners can be clicked, arrow/letter keys go to pages that listen for them, and timers (setInterval/setTimeout) keep running while the page is shown. The page is redrawn when scripts change it. Scripts that hang are cut off without freezing the desktop.
 
