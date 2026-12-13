@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 94 (2026-12-13)
+- Browser JavaScript: clicks, keys and timers now reach the page's scripts. Things with onclick or click listeners can be clicked, arrow/letter keys go to pages that listen for them, and timers (setInterval/setTimeout) keep running while the page is shown. The page is redrawn when scripts change it. Scripts that hang are cut off without freezing the desktop.
+
 ## Build 93 (2026-12-13)
 - Empyrean browser: JavaScript step 2: EXTERNAL SCRIPT FILES. Pages that load their code with <script src=...> now get those files fetched (up to 12, 600 KB each, relative and // addresses understood) and run in order in the same sandbox, so libraries and app scripts share their functions and variables. A file that cannot be fetched is skipped; a broken one does not stop the others.
 
