@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 53 (2026-12-12)
+- **Tidier Start menu:** the long list is now five rows: **Apps** (Empyrean, Files, Notepad, Calculator, Paint, Music, Terminal, Angel), **System** (Settings, Devices, Monitor, Raziel, Tasks, Volume, About), Lock, Sleep and Shut down. Apps and System open a list beside the menu. Apps hidden by a low memory tier still disappear from the lists, and a folder with nothing left disappears.
+- Updated about 50 test scripts to the new menu positions and ran the desktop, apps and Angel test groups: all passed.
+
 ## Build 52 (2026-12-12)
 - **Fan wording:** a fan that only has on and off (common on old PCs, shown as "lvl 1/1") now reads "ON" or "off" in the System Monitor and "on (on/off only)" in the Terminal. Fans with several levels still show "level N of M", and fans that report speed show RPM.
 
