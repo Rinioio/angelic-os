@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 84 (2026-12-13)
+- **Five more games** on a second page of the Games menu (Tab or the Page button; press 1-5 on that page): **Solitaire** (Klondike: click a card then where it goes, click the stock to deal, click a top card twice to send it to its foundation), **Sudoku** (every puzzle has exactly one solution; click a square and type 1-9, or use the number buttons), **Space Invaders** (Left/Right, Space to fire, waves get faster), **Lights Out** and the **Sliding Puzzle** (click a tile or use the arrow keys). Fewest-moves bests and wins are saved on the data disk. That makes 13 games.
+
 ## Build 82 (2026-12-13)
 - **Four more games** in the Games window (now eight; press 1-8): **Breakout** (Left/Right keys or click to move the paddle, Space or click to launch, 3 lives, levels get faster), **Pong** (you against the computer, first to 7, Up/Down or W/S), **Memory** (find the 8 pairs in as few moves as you can) and **Connect Four** (click a column or press 1-7 against a computer player that blocks and sets traps). Best scores and wins are saved on the data disk.
 
