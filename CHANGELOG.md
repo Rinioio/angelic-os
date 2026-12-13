@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 89 (2026-12-13)
+- Empyrean browser: WebP pictures (still ones, lossy and lossless, with see-through parts) and SVG drawings now show. Both are decoded in the sandboxed picture helper, so a damaged file can only fail, never crash the desktop. Tiny SVG icons are drawn twice as big; wide pictures are shrunk to fit.
+- New open-source parts: libwebp (BSD) and nanosvg (zlib licence).
+
 ## Build 88 (2026-12-13)
 - Empyrean browser: better DOWNLOADS. The status bar shows the file name, percent and size while it downloads, and a blue progress line runs under the buttons.
 - A file with a name that already exists is saved as name-1, name-2... instead of overwriting.
