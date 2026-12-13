@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 93 (2026-12-13)
+- Empyrean browser: JavaScript step 2: EXTERNAL SCRIPT FILES. Pages that load their code with <script src=...> now get those files fetched (up to 12, 600 KB each, relative and // addresses understood) and run in order in the same sandbox, so libraries and app scripts share their functions and variables. A file that cannot be fetched is skipped; a broken one does not stop the others.
+
 ## Build 92 (2026-12-13)
 - Empyrean browser: JAVASCRIPT, step 1. A page's own <script> blocks now run in a sandbox (the QuickJS engine, in a separate helper process with a 3 second limit, a memory limit, no files and no network) before the page is shown.
 - A small page API works: document.write, getElementById/querySelector(All), innerHTML, textContent, attributes, style, classList, createElement/appendChild, document.title, location, console.log, setTimeout/setInterval, DOMContentLoaded/load/onload, promises and modern JavaScript.
