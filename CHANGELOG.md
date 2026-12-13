@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 46 (2026-12-12)
+- **Screen sleep now really blacks out the screen.** On the real laptops the screen never switched off (the graphics driver ignores the blank request and there is no backlight control), so Sleep only looked like a quick lock. The OS now paints the whole screen black itself and draws nothing until it is woken. Test checks the screen is black while asleep.
+
 ## Build 45 (2026-12-12)
 - **Screen sleep woke instantly on a real laptop** (the click that started it counted as a wake-up). It now ignores input for 2.5 seconds, then wakes on a key or button press, a good amount of mouse movement, or the lid opening. What woke it is written to `/data/sleep.log` when a data disk is present.
 
