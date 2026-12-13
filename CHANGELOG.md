@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 52 (2026-12-12)
+- **Fan wording:** a fan that only has on and off (common on old PCs, shown as "lvl 1/1") now reads "ON" or "off" in the System Monitor and "on (on/off only)" in the Terminal. Fans with several levels still show "level N of M", and fans that report speed show RPM.
+
 ## Build 51 (2026-12-12)
 - **Lighter on old CPUs:** dragging or resizing a window now applies mouse movement at most every 25 ms (using the newest position) instead of repainting the whole screen for every tiny movement. If one repaint takes more than 12 ms (a slow computer), the window is dragged as an outline over a saved picture of the screen and repainted once when you let go. Fast computers keep the live drag. Tested, including a forced-outline test.
 
