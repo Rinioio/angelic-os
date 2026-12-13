@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 43 (2026-12-12)
+- **Sleep, third try:** real suspend (deep and light) woke both test machines with a dark screen. Start > Sleep and Terminal `sleep` now do a **screen sleep**: the desktop locks, the screen and backlight switch off, and the first key press, mouse movement or lid opening wakes it. The machine keeps running, so it always wakes. Real suspend is still available as `sleep deep` (experimental). Tested in the emulator.
+
 ## Build 41 (2026-12-12, ISO only)
 - **Old network cards:** the ISO now carries drivers for about 25 older Ethernet chips (Realtek 8139, Intel e100, VIA Rhine, SiS, nForce, Broadcom, Atheros, 3Com, AMD PCnet, Marvell and more). Confirmed on an old eMachine booted from a CD-R: it connects to the internet. Idle memory is about 5 MB higher (111 MB).
 
