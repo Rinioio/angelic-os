@@ -1,2 +1,2 @@
-build=81
-version=0.7 (build 81, 2026-12-13)
+build=82
+version=0.7 (build 82, 2026-12-13)

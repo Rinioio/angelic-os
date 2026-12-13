@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 82 (2026-12-13)
+- **Four more games** in the Games window (now eight; press 1-8): **Breakout** (Left/Right keys or click to move the paddle, Space or click to launch, 3 lives, levels get faster), **Pong** (you against the computer, first to 7, Up/Down or W/S), **Memory** (find the 8 pairs in as few moves as you can) and **Connect Four** (click a column or press 1-7 against a computer player that blocks and sets traps). Best scores and wins are saved on the data disk.
+
 ## Build 81 (2026-12-13)
 - **Games.** A new Games window (Start > Apps > Games) with four built-in games that run right in the OS, no web needed: **Snake**, **Minesweeper**, **Tetris** and **2048**. Pick one by clicking or pressing 1-4; Esc goes back to the menu, N starts over, P pauses. Arrow keys (or WASD) play; Tetris uses Up to turn and Space to drop; Minesweeper opens squares with a click and places flags with the Flag button or the F key. Best scores are kept on the data disk.
 
