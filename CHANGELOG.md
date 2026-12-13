@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 91 (2026-12-13)
+- Browser video extras: a VOLUME slider (small bar after the Snd button; click to set), a FULLSCREEN button ([] at the right end of the controls) that fills the page area with the picture, and keys in fullscreen: Space pause, Left/Right jump 10 s, Up/Down volume, M mute, F or Esc leave.
+- Volume stays set for the next video; sound follows the slider (squared so it feels even).
+
 ## Build 89 (2026-12-13)
 - Empyrean browser: WebP pictures (still ones, lossy and lossless, with see-through parts) and SVG drawings now show. Both are decoded in the sandboxed picture helper, so a damaged file can only fail, never crash the desktop. Tiny SVG icons are drawn twice as big; wide pictures are shrunk to fit.
 - New open-source parts: libwebp (BSD) and nanosvg (zlib licence).
