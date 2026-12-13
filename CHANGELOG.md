@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 73 (2026-12-13)
+- **Uriel window text fixed:** the "Takes minutes..." line was wider than the window and spilled onto the desktop, and long drive names or messages could do the same. Lines are now shortened to fit and spaced a little wider.
+
 ## Build 72 (2026-12-13)
 - **Delete a whole folder at once.** In the Files window, Delete on a folder that has things in it now asks "Delete folder X and EVERYTHING in it? Press Delete again (Esc cancels)" and then removes the folder and all its contents in the background (Esc stops it). Terminal: `rm -r FOLDER` (check progress with `zipstatus`); plain `rm` still refuses a full folder. It only works inside your data disk, never follows links, and never touches anything outside the folder.
 
