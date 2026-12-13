@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 58 (2026-12-13)
+- The "New drive" window now says what is on the drive before asking to erase it: empty, a Linux disk with files, a Windows (NTFS) disk, a FAT drive, or other data.
+
 ## Build 57 (2026-12-13)
 - **Safety fix:** the data disk is now only ever a blank drive or a drive we formatted ourselves (label ANGEL). Before, any disk with a Linux file system could be picked up and written to, which damaged one on the old PC. Other people's disks are ignored and never touched.
 - The kernel's own messages no longer print over the desktop (only emergencies do).
