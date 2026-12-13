@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 49 (2026-12-12)
+- **System Monitor** (Start menu, top; Terminal `monitor`): bars for CPU load, RAM and data-disk use, plus every temperature and fan speed the machine reports (hwmon sensors, ACPI thermal zones, ACPI fan level). Sensor drivers for Intel, AMD, Dell and HP were added. Machines that report no temperatures or fan speed say so instead of showing nothing. Updates every 1.5 s only while the window is open. Tested with fake sensor data (unit test) and in the emulator; real readings depend on the laptop.
+
 ## Build 46 (2026-12-12)
 - **Screen sleep now really blacks out the screen.** On the real laptops the screen never switched off (the graphics driver ignores the blank request and there is no backlight control), so Sleep only looked like a quick lock. The OS now paints the whole screen black itself and draws nothing until it is woken. Test checks the screen is black while asleep.
 
