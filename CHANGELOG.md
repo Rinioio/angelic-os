@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 86 (2026-12-13)
+- Empyrean browser: TABS. New buttons in the bar: [+] new tab, [*] bookmark or un-bookmark this page, [B] the bookmark list (each entry has a remove link). With two or more tabs a tab strip appears; click a tab to switch, its x to close (up to 6 tabs).
+- Bookmarks are saved on the data disk (/data/browser_bookmarks); without a data disk they last until shutdown.
+- The address bar moved right to make room for the new buttons.
+
 ## Build 85 (2026-12-13)
 - Browser videos now have SOUND. The audio track (AAC, Vorbis, Opus, MP3) is decoded next to the picture and played through the sound card, kept in step with the picture; pausing or jumping silences it at once.
 - New Snd/Off button between the play button and the seek bar to mute the video. Angel's voice and the music player still get the card first.
