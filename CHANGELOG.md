@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 103 (2026-12-14)
+- Angel can now do things, not just talk: open more apps (music, browser, monitor, devices, volume...), open a website or search ("go to example.com", "search for pancakes"), change the volume ("volume up", "set volume to 40", "mute"), find your files ("find recipe"), tell battery / free memory / uptime, and lock the screen.
+- Shut down, restart and sleep: she asks "yes or no?" first, and does nothing unless you say yes.
+
 ## Build 102 (2026-12-14)
 - Angel searches her own knowledge: about 45 built-in how-to facts about the OS, her memories, your Notepad notes and the text/markdown files on the data disk (and in Downloads). With no AI model she answers from the best match and says where it came from ("From your notes: ..."); with a model the best facts are put into its prompt. Typos and plurals are tolerated; chatter that only shares stray words does not trigger it. "Tell me about raziel" now gets an answer instead of an "open about" hint.
 
