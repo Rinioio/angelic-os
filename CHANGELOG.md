@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 116 (2026-12-14)
+- Moods: "be calm", "be cheerful", "be brief" (or "I like short answers"). Her greetings, thanks and replies change, her halo colour changes, brief mode cuts long answers to one sentence, and the mood is remembered after a restart.
+- Smarter memory: she connects what you tell her. Say "my sister is Anna" and "Anna's birthday is June 3", then ask "when is my sister's birthday?". Newer facts replace older ones. She says what she doesn't know about someone, and asks you to tell her.
+- Dates: "what's coming up" lists birthdays and anniversaries in the next 60 days, and she gives a heads-up at start (and once a day) about any in the next 3 days.
+
 ## Build 113 (2026-12-14)
 - Angel summarizes and reads aloud: "summarize this page", "summarize my note", "summarize story.txt", "read this page", "read my note", then "keep reading" for the next piece. Summaries pick the key sentences (no AI model needed). Reading speaks even when Voice is Off in Settings, because you asked her to; "stop reading" stops it.
 - Fixed: when Angel (or anything) opened Empyrean with an address before it was ever shown, it jumped back to its home page.
