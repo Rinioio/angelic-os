@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 111 (2026-12-14)
+- Hands-free voice: in Settings, click Microphone until it says Hands-free. Say "angel", she answers "Yes?", then say a phrase ("what time is it", "set a timer for one minute", "volume up"...). She keeps listening for follow-ups for about 9 seconds, then goes back to waiting for the wake word. She never listens while she is speaking or thinking. Setting it back to Off stops it at once.
+- 13 new phrases she can recognise by voice (angel, volume up/down, mute, unmute, open music, open the browser, lock the screen, battery, two timers, my reminders, cancel my reminders). Spoken numbers like "one minute" now work for timers typed too.
+
 ## Build 108 (2026-12-14)
 - Angel can look things up online: "look up pancakes" fetches a short summary from Wikipedia (needs a network cable; she says so when offline). She only goes online when you ask.
 
