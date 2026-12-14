@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 118 (2026-12-14)
+- Troubleshooting helper: ask "why is there no sound", "my microphone isn't working", "why can't I connect to wifi", "everything is slow", "my notes aren't saving", "the battery isn't charging", "why is the clock wrong", "my keyboard isn't working" or "the screen is dark". She checks the real state (sound card, mute and volume, network adapter, memory, data disk, battery, input devices) and says what is wrong and what to try. "Run a health check" checks everything and lists only the problems.
+
 ## Build 116 (2026-12-14)
 - Moods: "be calm", "be cheerful", "be brief" (or "I like short answers"). Her greetings, thanks and replies change, her halo colour changes, brief mode cuts long answers to one sentence, and the mood is remembered after a restart.
 - Smarter memory: she connects what you tell her. Say "my sister is Anna" and "Anna's birthday is June 3", then ask "when is my sister's birthday?". Newer facts replace older ones. She says what she doesn't know about someone, and asks you to tell her.
