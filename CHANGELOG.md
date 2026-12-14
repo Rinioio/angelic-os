@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 119 (2026-12-14)
+- Angel's driver doctor. "check my drivers" tests every driver file against this build's list. "look up my drivers online" compares them with a signed driver list (same author key as updates). "fix my drivers" shows what is wrong, asks yes/no, backs up the old files first, downloads the right ones, checks each against the signed hash, and installs them on the data disk only; they are used after a restart, and skipped automatically if a start fails with them. "restore my drivers" undoes it. Forged lists, wrong kernel and tampered downloads are refused.
+
 ## Build 118 (2026-12-14)
 - Troubleshooting helper: ask "why is there no sound", "my microphone isn't working", "why can't I connect to wifi", "everything is slow", "my notes aren't saving", "the battery isn't charging", "why is the clock wrong", "my keyboard isn't working" or "the screen is dark". She checks the real state (sound card, mute and volume, network adapter, memory, data disk, battery, input devices) and says what is wrong and what to try. "Run a health check" checks everything and lists only the problems.
 
