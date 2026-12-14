@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 99 (2026-12-14)
+- Angel's AI model: loads its file from the drive in one steady 1 MB-at-a-time sweep and shows "Loading her model: N%" with a progress bar. Before using a model she checks it fits in the free RAM; if not, the status says "too big for free RAM" and she answers without it.
+- Downloads: files are written as NAME.part, pushed to the drive every 2 MB, and only get their real name when complete (the folder is synced too). A cancelled or cut-off download leaves no half file behind. Unfinished downloads are hidden from the Downloads list.
+
 ## Build 98 (2026-12-13)
 - Browser JavaScript: mouse on canvas. Pressing, dragging, releasing and clicking on a script-drawn canvas reach the page (mousedown, mousemove, mouseup, click with positions), and pages that watch the pointer get hover moves too. Drawing programs and click-to-play games can now react. Right/middle buttons, scroll wheel and touch are not sent yet.
 
