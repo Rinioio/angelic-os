@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 108 (2026-12-14)
+- Angel can look things up online: "look up pancakes" fetches a short summary from Wikipedia (needs a network cable; she says so when offline). She only goes online when you ask.
+
 ## Build 106 (2026-12-14)
 - Angel sets reminders, timers and alarms: "remind me in 10 minutes to stretch", "set a timer for 5 minutes", "set an alarm for 7:30 am". When one goes off her window comes to the front and she says it. "My reminders" lists them, "cancel my reminders" clears them. They are kept on the data disk, so they survive a restart.
 
