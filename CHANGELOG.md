@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 97 (2026-12-13)
+- Browser JavaScript: canvas drawing. Pages can paint on a <canvas> with scripts: filled and outlined rectangles, lines, paths, circles and arcs, colours (hex, rgb, hsl, names), transparency, move/scale/rotate, text (simple built-in font), copying one canvas onto another, and animation with requestAnimationFrame. Not yet: mouse input on the canvas, gradients (first colour is used), clipping, image files drawn onto the canvas.
+
 ## Build 96 (2026-12-13)
 - Browser JavaScript: fetch() and XMLHttpRequest work for GET requests (text, JSON, status codes, failures). Page scripts can load data after the page is shown and redraw. Other request types (POST) report a network error for now.
 
