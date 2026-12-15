@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 141 (2026-12-15)
+- Browser: long pages (like Wikipedia articles) now open instead of failing with 'stopped'; pages that mark their content with <main> show just that content; hidden elements and Wikipedia's language list, menus and tool panels are left out; a browser-style User-Agent is sent.
+
 ## Build 137 (2026-12-15)
 - Angel: weather and news headlines (needs a network cable), email drafts in Notepad (no Mail app yet), an offline phrase book (Spanish, French, German), and 'this is Sam speaking' name profiles (voices are not recognised yet).
 
