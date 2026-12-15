@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 147 (2026-12-15)
+- Browser: working forms. Click a text box and type, press Enter or click a button to send the form (GET and POST); tick boxes and radio buttons work.
+- Browser: cookies are kept in memory and sent back to the site (including after redirects).
+- Browser: scripts get a few more browser pieces (Image, performance, Event, observers) so fewer pages stop on an error.
+- Browser: the log now says why a picture failed to load.
+
 ## Build 145 (2026-12-15)
 - Browser: pages now show their text colours, background colours (including a dark page background), and spacing from margins and padding (gaps above and below blocks, indented blocks). Centred text and boxes with borders are not drawn yet.
 
