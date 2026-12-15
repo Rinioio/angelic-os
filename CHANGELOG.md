@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 131 (2026-12-14)
+- Angel can keep named lists (shopping, packing), track habits with streaks, note spending, count down to dates, learn your own currency rates and run a focus timer.
+
 ## Build 130 (2026-12-14)
 - Angel learns 11 new things: maths and unit conversions ("15% of 240", "70 F to C", "days until Christmas"); jokes, riddles, trivia, short stories, coin and dice; a daily briefing ("good morning"); routines you teach her ("create a routine called work mode: open music, set volume to 30") and "do X then Y" chains; a calendar with a 10-minute warning; chat history that survives restarts ("what did I ask last time"); one-time heads-ups about low battery, a nearly full disk, low memory and ready updates (switch off with "turn suggestions off"); note tools in Notepad (tidy, fix spelling, to-do list, sort, remove duplicates, with "undo that"); "quiz me on my notes"; and step-by-step tours ("give me a tour", "show me how to update").
 - Her search no longer reads her own angel_*.txt files.
