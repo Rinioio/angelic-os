@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 143 (2026-12-15)
+- Browser: real CSS. The browser now reads a page's style sheets (linked and inline, with @media for screen width) and uses them to hide hidden parts (display:none), keep blocks and inline parts as the page says, and show bold and italic. Wikipedia articles now look like articles.
+
 ## Build 141 (2026-12-15)
 - Browser: long pages (like Wikipedia articles) now open instead of failing with 'stopped'; pages that mark their content with <main> show just that content; hidden elements and Wikipedia's language list, menus and tool panels are left out; a browser-style User-Agent is sent.
 
