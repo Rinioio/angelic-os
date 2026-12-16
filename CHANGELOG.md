@@ -5,6 +5,13 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 167 (2026-12-16)
+- Angel follow-ups: "tell me more" goes on with a Wikipedia summary or the next web result, "do that again" repeats the last request, "and in German?", "what about Rome?" change the last translation, weather or look-up, and "open it" opens a web result in Empyrean.
+- Angel web answers: "web search pancakes" (also "research ...", "find out about ...") reads the top results with their web sites and a short preview. Needs a network cable.
+- Angel "what am I looking at?" describes each open window (the page in Empyrean, the file in Notepad, the last Terminal command, the Files folder, Raziel's last scan) with a suggestion.
+- Angel skills by topic: "skills by topic", "help with web", "what haven't I tried" suggests something new.
+- Angel "Did you mean ...? Say yes" when a request is close to something she can do.
+
 ## Build 160 (2026-12-15)
 - Browser: Brotli pages, more CSS (block backgrounds, font sizes, underline/strike, right-align, attribute and first/nth-child selectors), flexbox and grid shown side by side, animated GIFs, history page (about:history), private browsing, Ctrl+S saves the page text, certificate warning page with a per-site "Continue anyway".
 
