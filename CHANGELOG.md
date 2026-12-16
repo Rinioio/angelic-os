@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 191 (2026-12-16)
+Angel gets more smart skills: feet-and-inches conversion, snooze for reminders (and she notices ones you snooze a lot), note commands (add a line, read it back, make a new note file), quick decisions (pick one, random number, draw a contact), typo-proof contact and list names, monthly budget goals with an 80% warning, a clash warning and durations when adding calendar events, page helpers for the browser (find a price, read in chunks), birthday card messages and next birthdays, a sleep and mood log (also in the weekly report), an offline facts pack (capitals, science, history), and a guided setup wizard (say: setup wizard).
+
 ## Build 183 (2026-12-16)
 Angel gets 19 new skills: duplicate and old file finder (moves extra copies to the trash only after you say yes), bill splitting, days between dates, age, note word count, password/PIN maker (shown once, never stored), checklist templates, recipe scaling, cups-to-grams and substitutions, "what's on / am I free" for any day and moving calendar events, habit coaching, spending summary, "add that to my list/note", asking about your note, reminder follow-up question ("When?"), teach-by-example ("when I say X, do Y"), currency rates, download-link opening, scores search, package and flight tracking, record-and-replay routines, weekly report, and study mode with spaced-repetition flashcards from your note.
 
