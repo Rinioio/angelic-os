@@ -5,6 +5,15 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 156 (2026-12-15)
+- Browser: find in page (Ctrl+F) with highlighted matches, "2 of 12" count, Enter for next, and a find bar with buttons.
+- Browser: select text by dragging across words, Ctrl+A selects the page, Ctrl+C copies.
+- Browser: table cells sit side by side in columns (rows line up); tables inside other tables work.
+- Browser: CSS borders and table border="1" are drawn as boxes.
+- Browser: cookies are saved to the data disk and survive a restart.
+- Browser: page, script, item and picture limits now grow with the RAM tier (page up to 2.5 MB Tiny, 4 MB Standard, 8 MB Comfortable, 16 MB Smart).
+- Browser: YouTube search pages are shown as a plain list (title, channel, length, views, age); the YouTube home page becomes a search box.
+
 ## Build 148 (2026-12-15)
 - Browser: pages sent compressed (gzip) now load.
 - Browser: pages that redirect themselves (meta refresh) are followed.
