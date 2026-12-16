@@ -5,6 +5,13 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 172 (2026-12-16)
+- Angel summarizes web addresses: "summarize bbc.com/news" (needs a network cable).
+- Angel tells the time in other cities, with summer time: "what time is it in Tokyo".
+- Angel keeps a contacts book: "add contact Sam phone 555 0100 email sam@home.com birthday May 3", "what is Sam's number", "my contacts", "delete contact Sam". A birthday also goes into her birthday reminders.
+- Angel makes repeating reminders: "remind me every Monday at 9 to take out the bins" (see them with "my schedule").
+- Angel shows what uses your disk: "what's using my space".
+
 ## Build 170 (2026-12-16)
 - Angel file helpers (data disk only): "make a folder called Photos", "rename recipe.txt to pancakes.txt", "copy notes.txt to Photos", "move it to Photos", "delete notes.txt" (asks yes/no, goes to the trash and can be restored), "what files do I have", "what is notes.txt". Her own files and system folders are protected.
 - Angel and Raziel: "is notes.txt safe" checks one file, "scan my files" opens Raziel.
