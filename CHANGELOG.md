@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 195 (2026-12-16)
+- Angel: meeting notes mode, reading list (save a page for later), offline password-strength and link-safety checks, trip planner, scale a recipe from the open page.
+- Angel: search inside your files, back up to a second USB drive (asks first, never touches boot media), table commands in the note (total, average, sort, add column), countdown bars, shopping list from recipes, medication log, named timers, text cleanup, writing prompts.
+
 ## Build 192 (2026-12-16)
 Driver repair no longer needs any driver files from the author. The signed list (drivers/catalog.bin) only names Ubuntu's own kernel-module packages; Angel streams the package from Ubuntu's servers, keeps only the modules whose SHA-256 matches the signed list, backs up the old file first, then installs. No kernel module or firmware is hosted in this repository.
 
