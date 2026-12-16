@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 160 (2026-12-15)
+- Browser: Brotli pages, more CSS (block backgrounds, font sizes, underline/strike, right-align, attribute and first/nth-child selectors), flexbox and grid shown side by side, animated GIFs, history page (about:history), private browsing, Ctrl+S saves the page text, certificate warning page with a per-site "Continue anyway".
+
 ## Build 156 (2026-12-15)
 - Browser: find in page (Ctrl+F) with highlighted matches, "2 of 12" count, Enter for next, and a find bar with buttons.
 - Browser: select text by dragging across words, Ctrl+A selects the page, Ctrl+C copies.
