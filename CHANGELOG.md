@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 204 (2026-12-16)
+- New app: Halo Academy (Start > System). Angel is the student and a language model you choose is the teacher (Ollama, LM Studio or llama.cpp on another computer). Pick the address and the brain, tick GPU and/or CPU, press Start lessons. Angel asks questions, keeps the answers as her own knowledge, then tests herself with reworded questions. Bars show how sure she is per topic, and a log shows everything the teacher and Angel said.
+- Angel: "start training", "stop training", "how is your training going". Questions she could not answer are kept so the teacher can be asked about them.
+- Network: POST requests can now send JSON.
+
 ## Build 199 (2026-12-16)
 - Angel: planning agent. "plan my day", "organize my week", "tidy up my computer", "get ready for my trip to X", or "make a plan: A, B". She shows the steps, you say yes, no or skip N, then she runs them and reports. Steps that delete or change things are refused.
 - Angel: personal knowledge base. Save a page or a fact, ask "what do I know about X" and get the answer with its source, list and remove items.
