@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 212 (2026-12-17)
+- Halo Academy tells the teacher on every question: answer briefly, and if unsure say so once and move on.
+- Angel skips questions she already knows (a lesson she is sure of, or one you corrected, including its other wordings) instead of asking the teacher again; the log says how many were skipped.
+
 ## Build 211 (2026-12-17)
 - New: ask Angel "how big is your brain" to see the model file size, about how many weights it has, and how many lessons, wordings and memory files she holds.
 - Halo Academy shows the same "Her brain" readout at the bottom of its window.
