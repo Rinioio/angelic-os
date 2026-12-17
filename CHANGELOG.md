@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 214 (2026-12-17)
+- Halo Academy: when Angel can't answer a question, she asks her teacher right away (if one is set up); say "stop learning from my questions" to turn it off.
+- The teacher now grades her answers, writes routines for her (checked against her real skills), gives a deeper answer to your own questions ("tell me more"), and checks her lessons for doubtful answers ("which lessons look wrong").
+- It also studies how you talk ("what is my style"), suggests skills she is missing ("what should you learn"), and can learn from a short piece of your text files (off by default: "study my files").
+- New Routines bar in Halo Academy.
+
 ## Build 212 (2026-12-17)
 - Halo Academy tells the teacher on every question: answer briefly, and if unsure say so once and move on.
 - Angel skips questions she already knows (a lesson she is sure of, or one you corrected, including its other wordings) instead of asking the teacher again; the log says how many were skipped.
