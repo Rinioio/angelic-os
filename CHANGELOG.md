@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 199 (2026-12-16)
+- Angel: planning agent. "plan my day", "organize my week", "tidy up my computer", "get ready for my trip to X", or "make a plan: A, B". She shows the steps, you say yes, no or skip N, then she runs them and reports. Steps that delete or change things are refused.
+- Angel: personal knowledge base. Save a page or a fact, ask "what do I know about X" and get the answer with its source, list and remove items.
+
 ## Build 195 (2026-12-16)
 - Angel: meeting notes mode, reading list (save a page for later), offline password-strength and link-safety checks, trip planner, scale a recipe from the open page.
 - Angel: search inside your files, back up to a second USB drive (asks first, never touches boot media), table commands in the note (total, average, sort, add column), countdown bars, shopping list from recipes, medication log, named timers, text cleanup, writing prompts.
