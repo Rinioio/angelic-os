@@ -5,6 +5,16 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 217 (2026-12-17)
+- Halo Academy can use a second teacher: where the two agree she trusts a lesson more, where they disagree she keeps it as unsure ("use <model> as second teacher").
+- Optional Wikipedia check of the teacher's facts ("check facts on the web on").
+- Practice chats: the teacher plays you in a short chat with follow-ups and grades her; nothing from the practice is kept and nothing is done.
+- She studies the mistakes you correct, topics you ask for ("teach yourself about gardening"), and wording for every skill she has, not just a few commands.
+- Export her lessons as training data ("export my lessons for training") to fine-tune a model on a PC.
+- Save her lessons to a USB stick and load them on another computer ("save my lessons to the usb stick" / "load my lessons from the usb stick").
+- Optional study while nobody is using the computer ("study while idle on"): at most one lesson every 6 hours, and she stops when you come back.
+- Fixed: the USB backup could not read FAT32 sticks.
+
 ## Build 214 (2026-12-17)
 - Halo Academy: when Angel can't answer a question, she asks her teacher right away (if one is set up); say "stop learning from my questions" to turn it off.
 - The teacher now grades her answers, writes routines for her (checked against her real skills), gives a deeper answer to your own questions ("tell me more"), and checks her lessons for doubtful answers ("which lessons look wrong").
