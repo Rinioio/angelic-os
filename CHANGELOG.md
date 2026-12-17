@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 206 (2026-12-17)
+- Model runner: Angelic OS can now run GGUF models (the format Ollama and Hugging Face use): Llama and Qwen types (Llama 2/3, TinyLlama, SmolLM, Qwen2/2.5) with F16, Q4_0, Q4_1, Q5_0, Q8_0, Q4_K, Q5_K and Q6_K weights. Copy a .gguf file to the data disk as angel_model.gguf (or angel_model.bin) and Angel uses it as her brain on Comfortable and Smart RAM.
+- Halo Academy: a third teacher type, "This computer", uses a .gguf file on the data disk as the teacher, with no network needed.
+- Output is folded to plain ASCII for the screen font.
+
 ## Build 204 (2026-12-16)
 - New app: Halo Academy (Start > System). Angel is the student and a language model you choose is the teacher (Ollama, LM Studio or llama.cpp on another computer). Pick the address and the brain, tick GPU and/or CPU, press Start lessons. Angel asks questions, keeps the answers as her own knowledge, then tests herself with reworded questions. Bars show how sure she is per topic, and a log shows everything the teacher and Angel said.
 - Angel: "start training", "stop training", "how is your training going". Questions she could not answer are kept so the teacher can be asked about them.
