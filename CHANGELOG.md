@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 239 (2026-12-18)
+- After each lesson run Angel counts the new lessons she is sure of since the last training kit. At 30 or more she tells you (Log and status line): "I have N new lessons since the last kit. Brain tab > Make training kit."
+- New tick box on the Brain tab: **Write a new kit to the USB stick by herself after a lesson run**. Off by default. When on, she writes the kit (same files as Make training kit) as soon as she has 30 new lessons and a USB stick is plugged in.
+- The Brain tab shows the running count of new lessons since the last kit.
+
 ## Build 238 (2026-12-18)
 - Halo Academy **Fact-check lessons** (Options tab button, or say "fact check my lessons"): goes through every lesson she has learned and asks Wikipedia about it. Lessons Wikipedia does not back up are marked unsure (? in the Lessons tab); nothing is deleted and lessons you corrected yourself are never touched.
 - **Small teachers** (about 1.5B or less, like qwen2.5-0.5b): the Wikipedia check turns on by itself during lessons, and the full fact-check runs when the lesson run ends.
