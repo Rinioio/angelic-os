@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 230 (2026-12-18)
+- Halo Academy Teacher tab: new **Model list** button shows three Qwen2.5 GGUF models that run inside Angel (size, RAM needed, what each is good for) and marks the ones already on the data disk.
+- **Find brains** now shows each model's size next to its name (Ollama models and .gguf files on the data disk), and clicking one says how much RAM it needs.
+- Sizes now show in GB for big files.
+
 ## Build 228 (2026-12-18)
 - Halo Academy warns when her own brain file (angel_model.gguf) is picked as the teacher: red line on the Teacher tab, a status message when you click it, and a note in the Log when lessons start.
 
