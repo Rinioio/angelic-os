@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 234 (2026-12-18)
+- Halo Academy: text no longer runs past the window edge onto the desktop. Every line is cut at the window edge, long status messages wrap onto two lines beside the Start/Stop button, and the "Test teacher" hint no longer collides with the Model list button.
+
 ## Build 232 (2026-12-18)
 - Halo Academy **Model list** now has a **Download** button for each of the three Qwen2.5 models. Angel fetches the file from Hugging Face onto her data disk with a progress percentage and a Cancel button. Only those three fixed addresses are used, only /data is written, and the file must match its exact size and SHA-256 and be a runnable GGUF before it gets its real name; anything else is deleted.
 - Not yet tried against the real Hugging Face site from the OS (only against a test server).
