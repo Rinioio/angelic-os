@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 222 (2026-12-17)
+Halo Academy window now has four tabs: Teacher, Progress, Log and Options (learn-right-away, files, Wikipedia and idle-study switches, second teacher, weekly report, teacher report card). Start/Stop and the status line stay visible on every tab. The window is shorter (560 px) and the log is taller.
+
 ## Build 220 (2026-12-17)
 Halo Academy trust and training upgrade. Angel can now:
 - Undo the last lesson session ("undo your last lesson"): a copy of her lessons is kept before each run.
