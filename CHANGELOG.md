@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 228 (2026-12-18)
+- Halo Academy warns when her own brain file (angel_model.gguf) is picked as the teacher: red line on the Teacher tab, a status message when you click it, and a note in the Log when lessons start.
+
 ## Build 227 (2026-12-18)
 - Halo Academy has a new **Brain** tab: Make training kit writes her lessons plus a ready-to-run training program to a second USB stick; run it on a PC, plug the stick back in, press Load new brain. She tests the new brain against her old one and keeps it only if it is not worse. Roll back restores the old one.
 - Angel understands: "make a training kit", "load my new brain", "roll back my brain".
