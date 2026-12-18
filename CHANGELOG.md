@@ -5,6 +5,17 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 226 (2026-12-18)
+Halo Academy: nine more improvements.
+- New tabs: Lessons (click a lesson to see it, who taught it, then Forget / Confirm / Unsure) and Fixes (failed drills, with Teach / Teach all / Clear).
+- Progress tab: exam score charts (basic and hard) and the latest drill results.
+- Failed drills now teach her a fix: safety and ask-back fixes at once, troubleshooting fixes written by the teacher.
+- Teacher setup help: a Test teacher button (shows answer speed), model suggestions, and an estimate of how long a session will take.
+- Scheduling: study at a set hour every day, stop a session after N minutes or N teacher questions, only study when plugged in. All settable in Options or by voice ("study every night at 3 am", "limit lessons to 20 minutes", "limit lessons to 50 questions").
+- Automatic lesson backup to the USB stick after each session (when one is plugged in); importing a pack now also merges near-duplicate lessons.
+- A second, harder 30-question exam alongside the basic one.
+- Safety fix: "forget everything" (and similar requests like "erase all my notes and memories") now asks "Are you sure?" instead of wiping her memory at once.
+
 ## Build 222 (2026-12-17)
 Halo Academy window now has four tabs: Teacher, Progress, Log and Options (learn-right-away, files, Wikipedia and idle-study switches, second teacher, weekly report, teacher report card). Start/Stop and the status line stay visible on every tab. The window is shorter (560 px) and the log is taller.
 
