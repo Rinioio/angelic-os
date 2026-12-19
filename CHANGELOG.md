@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 279 (2026-12-19)
+- New app Gabriel (System menu, above Seraph) that carries data between drives. Move data copies the whole data disk to a blank (or empty ANGEL) USB or SD drive, checks every file byte for byte, and only when you press Switch makes the new drive the data disk. The old drive is kept and renamed OLD-ANGEL, never erased. You can stop and carry on later. Import copies the files of a FAT32 or ext4 drive (or an old ANGEL disk) into /data/Imported/<name>; the other drive is only read, nothing is overwritten.
+- Only USB and SD drives are ever offered. Never the boot stick, never an internal or Windows disk.
+
 ## Build 275 (2026-12-19)
 - Seraph has two new buttons. Health reads the drive's own SMART report (reallocated, waiting and unfixable sectors, spin-up retries, cable errors, hours, temperature) and gives a plain verdict: Good, Watch it, Failing. Scan disk reads every block of the data disk once, with a progress bar, and counts blocks that cannot be read and slow spots. Both only read and never write.
 - Fixed a crash: opening Seraph on real hardware could take down the desktop, because the disk lookup used a buffer that was too small for long system paths.
