@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 258 (2026-12-19)
+- Halo Academy has a new **Code** tab. The teacher writes a small JavaScript program for each of 40 coding questions, Angel runs it in the safe sandbox (no files, no network, time and memory limits), and only programs that print the right answer become lessons in Computers. A wrong program gets one fix attempt.
+- The Code tab also has a "Try some JavaScript" box that runs one line in the sandbox and shows what it printed.
+- Lessons can now hold up to 100 per topic (was 60). Tested code lessons are not fact-checked against Wikipedia.
+- The tab strip is a little narrower to fit eight tabs.
+
 ## Build 256 (2026-12-19)
 - Fact-check: Stack Exchange question-and-answer sites are now the fifth place she asks, for how-to lessons. She picks the site from the words of the question (Cooking, Lifehacks, Home Improvement, Mechanics, Security, Stack Overflow, Super User) and reads the top accepted or well-voted answers.
 - The result line counts them as "Q&A sites". If the site says the daily limit is reached she stops asking it for an hour and the log says the web asked her to slow down.
