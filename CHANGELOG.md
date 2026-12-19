@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 256 (2026-12-19)
+- Fact-check: Stack Exchange question-and-answer sites are now the fifth place she asks, for how-to lessons. She picks the site from the words of the question (Cooking, Lifehacks, Home Improvement, Mechanics, Security, Stack Overflow, Super User) and reads the top accepted or well-voted answers.
+- The result line counts them as "Q&A sites". If the site says the daily limit is reached she stops asking it for an hour and the log says the web asked her to slow down.
+
 ## Build 252 (2026-12-19)
 - Fact-check: when a site answers "too many requests" or "busy" she waits a moment and asks once more, pauses briefly between questions, and tells you in the log how many times the web asked her to slow down (so "nothing found" is not mistaken for "no page").
 - Wikidata: names of several capital words ("Mount Everest") are looked up as one name; the question's subject only has to be in the description (60%), and short words like "DNA" count.
