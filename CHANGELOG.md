@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 265 (2026-12-19)
+- Every app now has a small icon: in the Start menu (Apps, System and the other entries), on the taskbar buttons, and in each window's title bar.
+
 ## Build 263 (2026-12-19)
 - Challenges the teacher invents now go through extra checks before Angel keeps them. The teacher must work out the answer a second time and agree with itself, a program that only prints the expected number is rejected, and a second program written without seeing the first must print the same answer. A challenge that fails any check is thrown away.
 
