@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 250 (2026-12-18)
+- Halo Academy fact-check now asks more than Wikipedia. When Wikipedia does not confirm a lesson it tries Simple English Wikipedia, then Wiktionary (for questions about a word or an idea about language), then Wikidata (short descriptions of the names in her answer, matched against the question). A lesson counts as backed up as soon as one of them confirms it.
+- The result line says how many each place backed up. Lessons are marked unsure (?) only when pages were found and none of them backed the lesson up; a lesson nothing covers is counted under "Nothing found" and left alone.
+- Wikidata alone never marks a lesson unsure: a short description that does not match is only "unclear".
+
 ## Build 247 (2026-12-18)
 - Halo Academy Log tab: long lines now wrap onto the next row (indented) instead of being cut off at the window edge, and Older/Newer scroll by rows.
 - The log keeps much more of each line: the teacher's answer, the second teacher, Angel's reply and the reworded question (up to about 200 to 250 characters instead of 70 to 90).
