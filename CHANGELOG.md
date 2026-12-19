@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 241 (2026-12-18)
+- Wikipedia checks (fact-check and the in-lesson check) now find pages for questions: when the whole question is not a page title she picks out its key words, searches Wikipedia for them, and reads the best page.
+- The fact-check is gentler: only clear clashes get the ? mark; in-between lessons are counted as "Unclear" and left alone.
+
 ## Build 240 (2026-12-18)
 - The Wikipedia fact-check now tells "could not reach the web" apart from "Wikipedia had no page for my questions". If the web is unreachable it stops after three tries instead of asking every lesson.
 
