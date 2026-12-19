@@ -5,6 +5,14 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 245 (2026-12-18)
+- Empyrean: fixed lines drawn through the text on Wikipedia and other pages (the bottom border of a block was one row too low).
+- Empyrean: the little [1] citation numbers, "[citation needed]" and the reference-list back arrows are hidden, and pronunciation guides are left out.
+- Empyrean: big headings no longer get cut off when a page lays its title out in a narrow column ("Canberra" showed as "Canb").
+- Empyrean: no stray space between a link and the comma or full stop after it.
+- Accented letters (Kāshān, Ñandú, Łódź) now show as the plain letter instead of a wrong letter or a question mark; a whole run of letters from another script shows as one "?" instead of one per letter.
+- Angel's Wikipedia answers: accents become plain letters, and bracket groups that only held a name in another script (for example "(Persian: ?)") are removed.
+
 ## Build 242 (2026-12-18)
 - Halo Academy: every built-in topic now has 40 starter questions instead of 6 (320 in all), so she has far more to study before the teacher has to write new ones.
 - Computers now includes coding questions (variables, loops, functions, git, Linux commands, debugging, JSON and more).
