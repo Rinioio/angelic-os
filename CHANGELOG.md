@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 259 (2026-12-19)
+- Angel can now write programs for you: say "write a program that counts the vowels in a word" (or use the new "Ask her to write a program" box in the Code tab). The teacher writes a JavaScript function and three tests, the sandbox runs them, and a failure goes back to the teacher for a fix (up to 3 tries). The result says how it was checked, and a program that never passed is marked "NOT checked OK".
+
 ## Build 258 (2026-12-19)
 - Halo Academy has a new **Code** tab. The teacher writes a small JavaScript program for each of 40 coding questions, Angel runs it in the safe sandbox (no files, no network, time and memory limits), and only programs that print the right answer become lessons in Computers. A wrong program gets one fix attempt.
 - The Code tab also has a "Try some JavaScript" box that runs one line in the sandbox and shows what it printed.
