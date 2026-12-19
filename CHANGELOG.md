@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 247 (2026-12-18)
+- Halo Academy Log tab: long lines now wrap onto the next row (indented) instead of being cut off at the window edge, and Older/Newer scroll by rows.
+- The log keeps much more of each line: the teacher's answer, the second teacher, Angel's reply and the reworded question (up to about 200 to 250 characters instead of 70 to 90).
+
 ## Build 245 (2026-12-18)
 - Empyrean: fixed lines drawn through the text on Wikipedia and other pages (the bottom border of a block was one row too low).
 - Empyrean: the little [1] citation numbers, "[citation needed]" and the reference-list back arrows are hidden, and pronunciation guides are left out.

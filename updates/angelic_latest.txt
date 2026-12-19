@@ -1,2 +1,2 @@
-build=245
-version=0.7 (build 245, 2026-12-18)
+build=247
+version=0.7 (build 247, 2026-12-18)
