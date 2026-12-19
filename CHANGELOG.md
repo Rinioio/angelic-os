@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 275 (2026-12-19)
+- Seraph has two new buttons. Health reads the drive's own SMART report (reallocated, waiting and unfixable sectors, spin-up retries, cable errors, hours, temperature) and gives a plain verdict: Good, Watch it, Failing. Scan disk reads every block of the data disk once, with a progress bar, and counts blocks that cannot be read and slow spots. Both only read and never write.
+- Fixed a crash: opening Seraph on real hardware could take down the desktop, because the disk lookup used a buffer that was too small for long system paths.
+
 ## Build 272 (2026-12-19)
 - Seraph now reports the free space on the data disk: how many separate pieces it is in and how big the biggest piece is. After a defragment it shows the numbers from before next to the new ones, so you can see what the defrag changed.
 
