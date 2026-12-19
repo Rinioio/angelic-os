@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 270 (2026-12-19)
+- New app **Seraph** (System menu), a disk defrag tool for Angel's data disk. Analyse shows how many big files are split into pieces, and on a spinning hard drive Defragment puts them back in one piece. Each file is copied whole, checked byte for byte, then swapped in with one rename, so the original is safe if you stop it or the power fails. It works only on the data disk (never the boot stick or an internal disk), refuses flash storage (SSD, USB stick, SD card), and skips files that changed a moment ago. Say "open Seraph" or "defrag my disk" to Angel.
+
 ## Build 268 (2026-12-19)
 - Fixed "Coding lessons stopped: file too big". A teacher that streams a lot of data per word (a coding model, or a thinking model that writes out its thoughts) could overflow the 24 KB reply buffer. The limit is now 120 KB, and if a teacher still writes far too much, the message says so in plain words instead of "file too big".
 
