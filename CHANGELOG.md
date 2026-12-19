@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 283 (2026-12-19)
+- The data disk now gets a real file system check (the e2fsck program, carried inside the OS so updates bring it along). If the computer was not shut down cleanly, the disk is checked and safe problems are fixed automatically before it is used. If something needs a manual repair, the disk is opened read only so nothing gets worse.
+- Seraph has two new buttons. Check files looks at the file system without changing anything. Repair (press twice, after a backup) schedules a full repair that runs at the next start, before anything else uses the disk, and saves a report.
+- The Seraph window is wider to fit the new buttons.
+
 ## Build 280 (2026-12-19)
 - Deleting a file in Files now asks "Delete NAME (size) for good?" so you see how big it is and that there is no trash bin. Seraph shows a tip to ask Angel to back up first.
 
