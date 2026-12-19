@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 268 (2026-12-19)
+- Fixed "Coding lessons stopped: file too big". A teacher that streams a lot of data per word (a coding model, or a thinking model that writes out its thoughts) could overflow the 24 KB reply buffer. The limit is now 120 KB, and if a teacher still writes far too much, the message says so in plain words instead of "file too big".
+
 ## Build 267 (2026-12-19)
 - Two more guards on coding lessons. A program that passes is run a second time and must print the same thing, and a program that is far too long (over 500 characters) or too slow (over 2 seconds) is not kept. This applies to the built-in and the teacher-invented challenges. The log now shows how long each program took.
 
