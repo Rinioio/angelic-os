@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 261 (2026-12-19)
+- Once Angel has passed all the coding challenges, pressing "Start coding lessons" makes the teacher invent new ones (up to 5 per run, easy to hard, up to 100 in total). A new challenge is kept only if a program written by the teacher passes it in the sandbox; the ones no program can pass are thrown away. Kept challenges are saved and become lessons.
+
 ## Build 260 (2026-12-19)
 - The Code tab in Halo Academy now has a live panel. While Angel does a coding lesson (or writes a program for you) it shows the question, the program the teacher wrote, what the sandbox printed next to what it should print, and the result (asking, running, passed, or asking for a fix).
 
