@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 242 (2026-12-18)
+- Halo Academy: every built-in topic now has 40 starter questions instead of 6 (320 in all), so she has far more to study before the teacher has to write new ones.
+- Computers now includes coding questions (variables, loops, functions, git, Linux commands, debugging, JSON and more).
+- Existing lessons are untouched; a topic she had finished simply carries on with the new questions.
+
 ## Build 241 (2026-12-18)
 - Wikipedia checks (fact-check and the in-lesson check) now find pages for questions: when the whole question is not a page title she picks out its key words, searches Wikipedia for them, and reads the best page.
 - The fact-check is gentler: only clear clashes get the ? mark; in-between lessons are counted as "Unclear" and left alone.
