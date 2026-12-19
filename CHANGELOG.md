@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 252 (2026-12-19)
+- Fact-check: when a site answers "too many requests" or "busy" she waits a moment and asks once more, pauses briefly between questions, and tells you in the log how many times the web asked her to slow down (so "nothing found" is not mistaken for "no page").
+- Wikidata: names of several capital words ("Mount Everest") are looked up as one name; the question's subject only has to be in the description (60%), and short words like "DNA" count.
+- Wiktionary: reads the English entries first; a dictionary definition backs a lesson with a 40% word match (definitions are short).
+
 ## Build 250 (2026-12-18)
 - Halo Academy fact-check now asks more than Wikipedia. When Wikipedia does not confirm a lesson it tries Simple English Wikipedia, then Wiktionary (for questions about a word or an idea about language), then Wikidata (short descriptions of the names in her answer, matched against the question). A lesson counts as backed up as soon as one of them confirms it.
 - The result line says how many each place backed up. Lessons are marked unsure (?) only when pages were found and none of them backed the lesson up; a lesson nothing covers is counted under "Nothing found" and left alone.
