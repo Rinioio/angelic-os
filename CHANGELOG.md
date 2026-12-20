@@ -5,6 +5,14 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 335 (2026-12-20)
+Night check: spelling and layout pass over every window.
+- Fixed text that was cut off or overlapping: Music "Rpt:Off" button, Paint "Select" button (now "Sel"), Teacher tab memory value overlapping its + button, Halo Academy Fixes tab lines running off the edge, Code tab buttons covering the description, Minesweeper flag button, Sudoku description.
+- Fixed wording: "1 items" and similar one-versus-many mistakes (Files, lessons, minutes, downloads, notes, checklists); "Best -0" in Sliding Puzzle and Lights Out; Angel's weather error no longer shows a blank city.
+- Terminal help now wraps at spaces instead of cutting words in half.
+- American spelling on screen: color, neighbors, organize, math, practice, Analyze, license, tire.
+- Test updates: Tasks and Academy 3 tests no longer depend on old window counts or tab positions.
+
 ## Build 329 (2026-12-20)
 - Training kit fix: the kit no longer downloads the newest llama.cpp, whose converter broke ("cannot import name ModelBase"). It now uses older known-good versions and tries several in turn.
 - If the last step fails, the trained model is kept. Running the kit again skips the training and only finishes the conversion (or run it with --finish).
