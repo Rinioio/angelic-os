@@ -1,2 +1,2 @@
-build=339
-version=0.7 (build 339, 2026-12-20)
+build=340
+version=0.7 (build 340, 2026-12-20)

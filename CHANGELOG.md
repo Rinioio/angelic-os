@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 340 (2026-12-20)
+- Coding lessons no longer repeat: a new challenge is refused if its key words match one she already has (so "how do I print out hello world?" and "how to print hello world in lua" count as the same), or if its task text is the same.
+- Test updated: reworded copies from the teacher are refused and only one is kept.
+
 ## Build 339 (2026-12-20)
 - The coding challenge bar now works in rounds. When she has passed every challenge and the teacher starts inventing new ones, the bar starts over at 0 and fills toward 20 new challenges ("Round 2: 4 of 20"). It is no longer stuck full and creeping up by one. The all-time total is still shown beside it.
 - Rounds are remembered for each language.
