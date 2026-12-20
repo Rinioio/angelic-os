@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 317 (2026-12-20)
+- Code tab: new "Questions: Auto / Easy / Medium / Hard" button next to the language button, remembered for each language. Easy is the beginner set, Medium adds lists, strings and small functions, Hard adds small algorithms such as primes, fibonacci, gcd, collatz and binary.
+- When she has passed everything at the chosen level, her teacher invents new questions at that level. If the teacher cannot, she makes some herself from templates with answers worked out in the OS. Each saved challenge remembers its level.
+
 ## Build 315 (2026-12-20)
 - Coding lessons: the limit on new challenges per language went from 300 to 1,500, so she can keep learning much longer before the Code tab runs dry.
 
