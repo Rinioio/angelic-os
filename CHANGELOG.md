@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 329 (2026-12-20)
+- Training kit fix: the kit no longer downloads the newest llama.cpp, whose converter broke ("cannot import name ModelBase"). It now uses older known-good versions and tries several in turn.
+- If the last step fails, the trained model is kept. Running the kit again skips the training and only finishes the conversion (or run it with --finish).
+
 ## Build 328 (2026-12-20)
 - Brain tab: two progress bars show when it is time to update her brain: "New lessons since last kit" and "Coding lessons since last kit", each out of 100. When one fills up it says to make a training kit. A red note appears if a lesson list is full and older lessons are being dropped.
 - The automatic kit now also starts when 100 new coding lessons have been passed, not only 100 new lessons overall.
