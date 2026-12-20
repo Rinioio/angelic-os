@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 342 (2026-12-20)
+- The Questions button on the Code tab now opens a drop-down list of all 13 levels (Auto to Infinite) to pick from, instead of cycling one level per click. The current level is marked with ">". Click a level to choose it; click anywhere else to close the list.
+- New test for the drop-down.
+
 ## Build 341 (2026-12-20)
 - Coding lessons have their own lists: one each for JavaScript, Python and Lua, with room for 500 lessons per language. They no longer compete with the 100-lesson list that everything else shares, so coding practice cannot push out other lessons (or the other way round).
 - Lessons she already has in the old shared list are moved into the right coding list once, the first time you open the Code or Lessons tab. Nothing is deleted.
