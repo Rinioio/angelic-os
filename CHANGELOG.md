@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 294 (2026-12-19)
+- Coding lessons: when the teacher invents new challenges, the finish line now says what happened (kept, thrown away, ideas I could not use), so "40 of 40" staying put is explained.
+
 ## Build 293 (2026-12-19)
 - Halo Academy: the training-kit reminder (and the automatic kit) now waits for 100 new lessons instead of 30, so each PC training run teaches her a bigger batch.
 
