@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 323 (2026-12-20)
+- Code tab, Questions button: three more levels after Divine: Titan (sums of primes, factorials modulo a number, divisor counts, repeating decimals), Cosmic (matrix chains, kings on a board, cheapest grid paths, binary tree counts) and Infinite (huge Josephus circles, partition numbers, knapsack, palindromes in two bases). Twelve levels above Auto in all.
+- Her templates were checked against independent Python code (707 questions). Question wording now says 2nd, 3rd and so on correctly, and a kings-on-a-board question that could run for ages was limited.
+
 ## Build 321 (2026-12-20)
 - Code tab, Questions button: three more levels after Legend: Genius (counting primes, modular powers, huge sums, amicable numbers), Mythic (partitions, blocked grid paths, maximum subarray, Stirling and Bell numbers, fewest jumps) and Divine (domino tilings, euler totients, inversion counts, distinct subsequences, palindrome products). That makes nine levels above Auto.
 - Her own templates for the higher levels were checked against independent Python code (888 questions, no wrong answers).
