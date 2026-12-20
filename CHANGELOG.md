@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 286 (2026-12-19)
+- Safer shutdown and restart. Disk jobs (defragmenting, scanning, copying) are told to stop first. The data disk is then unmounted, retrying for a few seconds if something is still finishing a write, and the drives Gabriel and the backup helper mounted are let go too.
+- When the data disk is an external (USB) hard drive, Shut down now also tells it to write out its cache and spin down before the power goes. Flash drives are left alone.
+
 ## Build 285 (2026-12-19)
 - Seraph's Scan disk now keeps a list of the unreadable blocks it finds. A new button, Avoid these blocks (press twice, after a backup), schedules marking them as bad at the next start, so the file system stops using them. Files that sat on those blocks are moved off first. Marking blocks does not bring back data that was already lost, and a drive with bad blocks is failing: replace it.
 - Progress bars for the file system check: Seraph's Check files shows a bar and percent, and the check at startup shows a bar on the boot screen.
