@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 303 (2026-12-19)
+- Coding lessons now have a language button in the Code tab. Python joins JavaScript, with its own 40 challenges, its own results file and its own teacher prompts.
+- Python programs run in a small Python interpreter built into the OS, inside a separate helper process with time and memory limits.
+- Writing programs from a request (the Write box) still works with JavaScript only.
+
 ## Build 300 (2026-12-19)
 - Coding lessons: new "Practise 1 hour" button. She keeps starting new runs by herself (including challenges she makes herself) until the hour is up or you press Stop; the Code tab shows the minutes left.
 - The coding challenge list can now hold 300 challenges (was 60).
