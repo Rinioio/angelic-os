@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 338 (2026-12-20)
+- The fact-check remembers what it has proven: a lesson that Wikipedia or another source backs up is marked as fact-checked (a "+" in the Lessons tab) and left out of later fact-checks, so she stops looking the same lessons up again. Unsure lessons and ones no source could confirm are still asked again later.
+- The Lessons tab and the fact-check no longer stop at 200 lessons: they now cover every lesson file (up to 900).
+- New test for a full set of 900 lessons; fact-check tests updated.
+
 ## Build 337 (2026-12-20)
 Safe shutdown, expanded.
 - Fixed the disk being checked at every start: after Angel had used her real brain (a GGUF file), that file stayed open from the data disk, so shutdown could not unmount the disk cleanly. Shutdown and restart now stop any answer being written, let go of the brain file, then unmount.
