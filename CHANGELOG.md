@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 339 (2026-12-20)
+- The coding challenge bar now works in rounds. When she has passed every challenge and the teacher starts inventing new ones, the bar starts over at 0 and fills toward 20 new challenges ("Round 2: 4 of 20"). It is no longer stuck full and creeping up by one. The all-time total is still shown beside it.
+- Rounds are remembered for each language.
+
 ## Build 338 (2026-12-20)
 - The fact-check remembers what it has proven: a lesson that Wikipedia or another source backs up is marked as fact-checked (a "+" in the Lessons tab) and left out of later fact-checks, so she stops looking the same lessons up again. Unsure lessons and ones no source could confirm are still asked again later.
 - The Lessons tab and the fact-check no longer stop at 200 lessons: they now cover every lesson file (up to 900).
