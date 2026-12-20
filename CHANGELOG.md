@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 313 (2026-12-20)
+- Halo Academy, Brain tab: new "Coding skills" page (button top right). For JavaScript, Python and Lua it shows how much she has passed, a level (just starting to very strong), her share of all her coding knowledge, and progress bars for seven skill areas (basics, numbers, text, lists and tables, loops, functions, choices and errors).
+
 ## Build 310 (2026-12-19)
 - The Write box ("write a program that ...") now works in Python and Lua as well as JavaScript, using the language picked in the Code tab.
 - Halo Academy, Teacher tab: new "Teacher memory (context length)" setting (up to 65536 tokens) that is sent to Ollama with every question, and "Teacher answer length" (normal or 4x longer) so the teacher can give longer answers. LM Studio and other servers take the context length only when the model is loaded there.
