@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 337 (2026-12-20)
+Safe shutdown, expanded.
+- Fixed the disk being checked at every start: after Angel had used her real brain (a GGUF file), that file stayed open from the data disk, so shutdown could not unmount the disk cleanly. Shutdown and restart now stop any answer being written, let go of the brain file, then unmount.
+- The physical power button now does a safe shutdown (disk unmounted, external drive told to spin down) instead of doing nothing.
+- New tests: shutdown with a brain in use, and the power button.
+
 ## Build 335 (2026-12-20)
 Night check: spelling and layout pass over every window.
 - Fixed text that was cut off or overlapping: Music "Rpt:Off" button, Paint "Select" button (now "Sel"), Teacher tab memory value overlapping its + button, Halo Academy Fixes tab lines running off the edge, Code tab buttons covering the description, Minesweeper flag button, Sudoku description.
