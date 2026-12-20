@@ -5,6 +5,13 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 341 (2026-12-20)
+- Coding lessons have their own lists: one each for JavaScript, Python and Lua, with room for 500 lessons per language. They no longer compete with the 100-lesson list that everything else shares, so coding practice cannot push out other lessons (or the other way round).
+- Lessons she already has in the old shared list are moved into the right coding list once, the first time you open the Code or Lessons tab. Nothing is deleted.
+- The Lessons tab, training kit, lesson backup/restore, undo and Angel's own lookups all include the coding lists. Angel can now search up to 3,400 lesson snippets at once.
+- The Brain tab's "lesson lists are full" warning counts coding lists too (full at 500).
+- New test for the move; older tests updated for the new file names.
+
 ## Build 340 (2026-12-20)
 - Coding lessons no longer repeat: a new challenge is refused if its key words match one she already has (so "how do I print out hello world?" and "how to print hello world in lua" count as the same), or if its task text is the same.
 - Test updated: reworded copies from the teacher are refused and only one is kept.
