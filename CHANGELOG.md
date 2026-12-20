@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 290 (2026-12-19)
+- Gabriel's progress is much clearer. One bar now covers both copying and checking, with the percent, speed, an estimate of the time left, and a running timer that counts up every second so you can tell slow from frozen. It shows which file it is on and whether it is copying, checking, or waiting for the drive to write out. If no data moves for 15 seconds it says the drive is slow or busy. Data is pushed to the drive as it goes, so the bar follows the real speed of the drive instead of stalling at the end of a big file.
+
 ## Build 288 (2026-12-19)
 - Gabriel has an Erase drive button for a USB drive that has the wrong file system (a Windows drive, for example). It asks twice, then wipes the start and end of the drive so it is blank, and Move data can use it. It never works on the data disk, the boot stick, or the drive that just received a copy of your data.
 
