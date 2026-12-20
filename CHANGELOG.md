@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 325 (2026-12-20)
+- Code tab: new "Test her brain" button. Her own brain (angel_model.gguf) writes 10 coding programs by itself with no teacher; the sandbox runs them and checks the answers. Only challenges the teacher already passed are used, at the question level picked for that language.
+- Brain tab, Coding skills page: each language now shows "On her own: X of Y tried", so you can see whether training a new brain on the coding lessons really made her better. The results start fresh whenever the brain file changes.
+
 ## Build 323 (2026-12-20)
 - Code tab, Questions button: three more levels after Divine: Titan (sums of primes, factorials modulo a number, divisor counts, repeating decimals), Cosmic (matrix chains, kings on a board, cheapest grid paths, binary tree counts) and Infinite (huge Josephus circles, partition numbers, knapsack, palindromes in two bases). Twelve levels above Auto in all.
 - Her templates were checked against independent Python code (707 questions). Question wording now says 2nd, 3rd and so on correctly, and a kings-on-a-board question that could run for ages was limited.
