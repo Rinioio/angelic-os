@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 300 (2026-12-19)
+- Coding lessons: new "Practise 1 hour" button. She keeps starting new runs by herself (including challenges she makes herself) until the hour is up or you press Stop; the Code tab shows the minutes left.
+- The coding challenge list can now hold 300 challenges (was 60).
+
 ## Build 298 (2026-12-19)
 - Coding lessons: when the teacher is too small to invent a challenge, Angel now makes one herself (numbers, words, loops, factorials...) with the answer worked out in her own code. The teacher only has to write the program, and it still has to pass checks (including a second program) before she keeps it.
 - The Log tab says why a teacher idea was refused, what the teacher said, and when she made one herself.
