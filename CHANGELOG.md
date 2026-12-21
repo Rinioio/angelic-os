@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 345 (2026-12-20)
+- The training kit now only holds lessons that can be trusted without the person checking them: lessons a program tested in the sandbox, lessons a fact-check backed up with a source (the "+" ones), lessons you corrected, and her own fixes. Lessons that only the teacher vouched for stay as notes until a check passes them. This protects the new brain from a small teacher's mistakes.
+- New checkbox on the Brain tab: "Kit: only lessons that were tested or checked (safest)", on by default. Turn it off to put every lesson she is sure of into the kit like before. A line below it says how many lessons are waiting for a check.
+- The "new lessons since last kit" bar counts the same lessons the kit will hold.
+- If nothing is checked yet, making a kit says so and tells you what to run first.
+
 ## Build 344 (2026-12-20)
 - The training kit now asks Windows (and macOS) not to go to sleep while it trains, because training takes a long time and a laptop would otherwise sleep partway through. Closing the lid still puts a laptop to sleep, so the kit tells you to keep the lid open and plug in the charger. The kit's README says the same.
 
