@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 365 (2026-12-21)
+- Coding lessons: small teachers often answered "how do I print hello world" instead of the three lines (Q, TASK, ANSWER). The first Auto level now asks for a small calculation instead of printing text, and the request includes a worked example and says the task must not contain the answer.
+
 ## Build 364 (2026-12-21)
 - Teacher programs: curly quotes, long dashes and no-break spaces are turned into plain characters (they caused "invalid character" errors), and a "CODE:" line the model repeats inside its code block as a comment is dropped, so it no longer ends up in the saved lesson.
 
