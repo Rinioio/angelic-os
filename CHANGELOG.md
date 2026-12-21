@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 363 (2026-12-21)
+- Log tab: new "What she asks" button shows every question she sent to a teacher and the answer that came back (and what her own brain was given and wrote in Test her brain and the Exam). "Show the log" switches back. Kept in memory only.
+- Test her brain / Exam: her lessons store a program on one line with " | " between its lines and "Example:" in front, and her brain copied that, so her programs failed with a syntax error. The "Example:" is now dropped and " | " turned back into line breaks before her program runs.
+
 ## Build 361 (2026-12-21)
 - Much stricter checks on coding lessons the teacher invents, so a small teacher cannot teach her bad code:
   - The task may not already say the answer ("print 10"), and the answer may not be an error, "none" or "undefined".
