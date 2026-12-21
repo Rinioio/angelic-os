@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 352 (2026-12-20)
+- Test her brain / Exam: opening sentences before her program are skipped (up to 6 lines), she is asked to start with the first line of code, and she gets more room (320 tokens) to answer.
+
 ## Build 351 (2026-12-20)
 - Test her brain / Exam: a line of talk before her program ("Here is the program:", or just "python") is now removed, so it no longer causes a syntax error on line 1.
 - When she fails, the log now shows the start of what she wrote, so you can see why.
