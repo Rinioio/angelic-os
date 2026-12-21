@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 350 (2026-12-20)
+- Brain tab: new "Mark as done" button sets both training bars back to zero without making a kit.
+- Brain tab: when there is no saving disk, a red line says the bars start over after a restart.
+
 ## Build 349 (2026-12-20)
 - Cross-language check: when the teacher invents a coding challenge, a second program is now written in a different language (JavaScript and Lua lessons get a Python check, Python lessons get a Lua check). Both programs must print the same answer as the expected one before the lesson is kept.
 
