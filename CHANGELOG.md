@@ -5,6 +5,15 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 361 (2026-12-21)
+- Much stricter checks on coding lessons the teacher invents, so a small teacher cannot teach her bad code:
+  - The task may not already say the answer ("print 10"), and the answer may not be an error, "none" or "undefined".
+  - The program may not use random numbers, the clock, input, files, eval or other tricks (words inside quoted text are fine).
+  - It must do real work: a program that only prints typed-in numbers or text is refused.
+  - It must use what the lesson is about (for example upper for "uppercase", sort for "sort").
+  - All three languages must agree: after the first program, a second and a third programmer write it in the other two languages, and every answer must match.
+- The teacher gets 400 tokens for each of those programs.
+
 ## Build 359 (2026-12-21)
 - Fix: a coding program that ran in about half a second was refused as "too slow" on a computer with a slow disk, because the time spent writing the log line was counted. The run time is now measured once, before logging.
 - Teacher check: a small teacher (1.5B or less) is asked for only YES or NO. An answer in words such as "The answer is correct." or "That is incorrect." now counts too, so fewer lessons end up "unclear".
