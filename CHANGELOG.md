@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 354 (2026-12-20)
+- Coding lessons: the teacher is now asked for the program first (CODE:) and the one-sentence explanation after it, with room for 400 tokens, so small teachers no longer run out of room before the code. Python and Lua programs may use several lines.
+- When the teacher sends no program, the log shows the start of what it said.
+
 ## Build 353 (2026-12-20)
 - Code tab: while her own brain writes a program (Test her brain, Exam), the end of what she has written so far shows live in the "She wrote:" box.
 
