@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 357 (2026-12-21)
+- Teacher replies: a reasoning model's <think>...</think> part is now skipped even when it is thousands of characters long (replies are read up to 12,000 characters, not 800). If a reply ends while the model is still thinking, the log says so and suggests 4x longer or a non-thinking model.
+
 ## Build 356 (2026-12-21)
 - Lessons tab: new "Teacher check unsure" and "Teacher check all" buttons. The teacher reads each lesson and says whether the answer is right. A lesson it says is wrong is marked unsure (?) and the log shows what it suggests. A teacher over 1.5B that agrees marks the lesson checked (+); a small teacher that agrees only removes the unsure mark, and never overrules a lesson a web source backed up. Coding lessons and lessons you corrected are skipped.
 
