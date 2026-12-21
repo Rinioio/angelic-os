@@ -5,6 +5,14 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 348 (2026-12-20)
+- Her mistakes are now tracked. A question she gets wrong on her own, in Test her brain or the Exam, is logged as an open mistake for that language.
+- The wrong ones go back into the lesson pool. A mistake from Test her brain is reset so the teacher teaches it again. A mistake from the Exam, which was a fresh question, is kept as a real challenge instead of being thrown away.
+- The Coding skills page (Brain tab) has a new bar, "Her mistakes (fixed)", showing how many mistakes she has fixed out of all she has made, with the open counts for JavaScript, Python and Lua.
+- New "Fix her mistakes" button on that page: it starts the coding lessons with her open mistakes first (the teacher writes them again and the sandbox checks them).
+- Test her brain tests her open mistakes first. A mistake counts as fixed only when she solves it herself, with no teacher.
+- New tests for the mistake tracking and the fix button.
+
 ## Build 346 (2026-12-20)
 - New Exam button on the Code tab. It makes 10 fresh coding questions for the chosen language and level (the answers are worked out by her own code, not by a teacher), skips any she has ever been taught, and has her own brain write each program with no teacher. The sandbox checks the output. The score is kept for each brain file, and the log says how the brain before it did, so you can compare an old and a new brain fairly. The exam questions are thrown away afterwards and never added to her lessons.
 - The buttons on the Code tab row were resized to fit the new button.
