@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 358 (2026-12-21)
+- Fix: coding lessons stopped with "the teacher's answer was far too long" when the teacher (especially a thinking model, or with 4x longer on) wrote a long streamed reply. The reply buffer is now 1.5 MB instead of 120 KB.
+
 ## Build 357 (2026-12-21)
 - Teacher replies: a reasoning model's <think>...</think> part is now skipped even when it is thousands of characters long (replies are read up to 12,000 characters, not 800). If a reply ends while the model is still thinking, the log says so and suggests 4x longer or a non-thinking model.
 
