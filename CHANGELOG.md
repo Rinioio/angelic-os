@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 368 (2026-12-22)
+- Typo practice: a button on the Brain tab. The computer makes misspelled versions (swapped, missing, doubled or neighboring letters) of the questions of lessons she can trust and keeps them as other ways to ask. No teacher is used, and the answers stay the checked ones. Pressing it again adds nothing twice. They go into the next training kit.
+
 ## Build 367 (2026-12-22)
 - Tighter repeat check: a new coding challenge is refused when its question or its task shares about 3 of every 4 key words with one she already has, so reworded copies no longer get in.
 
