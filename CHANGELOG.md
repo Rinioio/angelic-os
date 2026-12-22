@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 372 (2026-12-22)
+- The teacher's Python requests (first try, fix, and second programmer) now say it may import math, string, collections or itertools, and no other module.
+
 ## Build 371 (2026-12-22)
 - Her Python sandbox can now import collections (Counter, defaultdict, deque) and itertools (permutations, combinations, product, chain, accumulate, islice, zip_longest, groupby and more). They are written in Python and loaded only when a program imports them. A new host test checks 14 programs against real Python. Classes with __iter__ now work in for loops. json, re, datetime and generators (yield) are still not supported.
 
