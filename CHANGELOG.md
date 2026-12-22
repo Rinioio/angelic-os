@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 377 (2026-12-22)
+- Full overnight test: all 188 test files pass.
+- Layout polish: Tasks window columns no longer overlap long app names; Progress tab labels no longer touch their bars; Lessons tab hint fits the window.
+
 ## Build 375 (2026-12-22)
 - The teacher limit meter now works per topic. Click the Topic button on the Teacher tab and the verdict and bars show that topic (new ideas, repeats) plus one bar for coding repeats. A topic where the teacher repeats itself shows red, so you can move on to another topic. The numbers are still kept per teacher model. (The earlier whole-teacher counts from Build 373 are not carried over.)
 
