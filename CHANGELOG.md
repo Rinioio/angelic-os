@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 374 (2026-12-22)
+- USB hotplug fix: pulling out a USB mouse receiver and plugging it back in now works without a reboot. The desktop used to keep the dead device marked as open, so a device that came back under the same number was ignored. A removed device is now closed and forgotten, and a new one is picked up within a second. The serial log shows HERMES_INPUT_REMOVED and HERMES_INPUT_ADDED. A new hotplug test unplugs and replugs a virtual USB mouse twice.
+
 ## Build 373 (2026-12-22)
 - Teacher limit meter at the bottom of the Teacher tab: three bars (new ideas, repeated ideas, programs that work) and a one-line verdict (still giving new ideas / starting to repeat itself / repeats itself a lot: it will not offer much more). Counted per teacher model and saved on the data disk; a different model starts again from zero.
 
