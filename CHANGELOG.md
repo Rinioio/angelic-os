@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 387 (2026-12-23)
+- Workshop: bigger Thinking pane. Brains that show their thinking stream it live; for the others Angel now starts each answer with a one-line plan, shown there.
+- Workshop: ideas. After a program runs fine, Angel suggests three short ideas as buttons; click one and she builds it. "[Ideas on]" turns this off. If you start typing while she is still thinking of ideas, she stops and answers you.
+
 ## Build 385 (2026-12-23)
 - Workshop: pictures. Attach a png, jpg, gif, webp or bmp (up to 2 MB). When you send, a vision model looks at it first and describes it, then the coder writes the program from that description.
 - The picker has an "Eyes for pictures" button: it picks a vision model automatically (names like llava, qwen-vl, gemma3) or cycles the models Halo Academy found.
