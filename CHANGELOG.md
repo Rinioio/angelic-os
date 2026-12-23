@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 392 (2026-12-23)
+- Workshop: room for thinking models. Coding answers and the ideas step may use up to 4,000 new tokens (was 1,500 and 200), and the default memory sent to Ollama is 8,192 (was 4,096). The thinking pane keeps up to 20,000 characters.
+
 ## Build 391 (2026-12-23)
 - Fixed: in Halo Academy's Teacher tab, the list of brains printed on top of the Study-one-topic row. The topic row moved lower (under the answer-length setting) and the help text is shorter.
 - Fixed a cut-off help line about LM Studio's context length.
