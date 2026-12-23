@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 396 (2026-12-23)
+- Halo Academy: in Auto, the coding questions now stay within what the teacher's size can manage, read from its name (up to 1B: very easy and easy; up to 2B: medium arrays and strings; up to 4B: medium objects and functions; bigger or unknown: no limit). The log says what it chose. Pick a level on the Questions button to go higher.
+
 ## Build 395 (2026-12-23)
 - Halo Academy, Code tab: new "All: Yes/No" button next to the Queue buttons. With All: Yes, a queue makes that many new lessons in each of JavaScript, Python and Lua, taking turns, and the bar shows all three together. A language whose list is full is skipped.
 
