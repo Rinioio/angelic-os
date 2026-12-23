@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 381 (2026-12-22)
+- New app: Workshop (Start > Apps > Workshop). Tell Angel what to build in the chat on the left; the program appears on the right as she writes it, with her thinking shown under the chat. She runs it in the sandbox, shows what it printed, and if it fails she reads the error and fixes it (up to two tries).
+- Pick JavaScript, Python or Lua. The brain is the model chosen in Halo Academy (a bigger coder model on your PC gives much better programs). Last program is saved on the data disk as workshop_last.
+- The desktop can now hold 32 windows (it was 24).
+
 ## Build 377 (2026-12-22)
 - Full overnight test: all 188 test files pass.
 - Layout polish: Tasks window columns no longer overlap long app names; Progress tab labels no longer touch their bars; Lessons tab hint fits the window.
