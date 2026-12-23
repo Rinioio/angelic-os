@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 390 (2026-12-23)
+- Workshop: the file list now closes by itself when you send a message, so the program box is visible again.
+
 ## Build 389 (2026-12-23)
 - Workshop: Chat mode (button next to Brain). Just talk with the teacher (or Angel's own brain): plain chat instructions, longer memory, longer answers. The program box, running and ideas are paused and nothing is lost; turn Chat off to build again.
 
