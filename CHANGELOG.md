@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 395 (2026-12-23)
+- Halo Academy, Code tab: new "All: Yes/No" button next to the Queue buttons. With All: Yes, a queue makes that many new lessons in each of JavaScript, Python and Lua, taking turns, and the bar shows all three together. A language whose list is full is skipped.
+
 ## Build 394 (2026-12-23)
 - Halo Academy, Code tab: new "Queue 100 / 500 / 1000 / 4000" buttons. Angel makes that many new coding lessons by herself, run after run, with a progress bar and a "Queue 37/500 kept" counter. Stop coding lessons ends it and saves everything. A queue only makes new challenges and gives up after 150 ideas in a row with none kept.
 - Each language can now hold up to 4,000 invented challenges (was 1,500).
