@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 388 (2026-12-23)
+- Workshop: Brain switch (top right). "Brain: Teacher" uses the model from Halo Academy; "Brain: Angel's own" uses her own brain file (angel_model) on this computer, streamed live, with Stop. Use it to test how well she codes by herself.
+- Workshop now says which model is answering: in the chat when empty, in the Thinking title and in the status.
+
 ## Build 387 (2026-12-23)
 - Workshop: bigger Thinking pane. Brains that show their thinking stream it live; for the others Angel now starts each answer with a one-line plan, shown there.
 - Workshop: ideas. After a program runs fine, Angel suggests three short ideas as buttons; click one and she builds it. "[Ideas on]" turns this off. If you start typing while she is still thinking of ideas, she stops and answers you.
