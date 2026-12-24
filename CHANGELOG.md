@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 408 (2026-12-24)
+
+- With a small teacher (about 1.5B or less), Angel now makes up the coding questions herself and the teacher only writes the programs that solve them. Before, the small teacher spent each turn trying to invent a question and mostly failed. The sandbox and the second-language check still verify every answer. The Academy log says so once.
+
 ## Build 407 (2026-12-24)
 
 - Angel's own question maker now also asks "find the bug" questions (a program that subtracts instead of adds, a loop that stops one short, a comparison pointing the wrong way, a counter that starts at 1).
