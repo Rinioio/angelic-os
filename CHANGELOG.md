@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 403 (2026-12-23)
+- Fact-check and Teacher check now show a progress bar on the Options tab, next to the Fact-check button, with the website she is asking right now (Wikipedia, Simple English Wikipedia, Wiktionary, Wikidata, Stack Exchange), the lesson number and how long is left. The Re-test page shows the same website name and how many lessons each source has backed up so far.
+
 ## Build 401 (2026-12-23)
 - Halo Academy, Brain tab: new "Re-test" page. Re-test lessons runs the teacher check on all lessons and then the fact-check, one after the other. Re-test coding answers makes the teacher work out each invented challenge's answer on its own; a different answer is listed as suspect. Suspect challenges are removed only when you press Remove suspects.
 
