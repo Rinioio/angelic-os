@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 416 (2026-12-24)
+
+- Fixed: the lessons she learned from documents were not in the training kit. They are now (each question and its other wordings with the answer), and they count toward the kit's new-lessons bar, so a new brain can learn what she read.
+
 ## Build 415 (2026-12-24)
 
 - Get texts: you choose how many pages a batch fetches (Pages: 5, 10 or 15). The Batch and Surprise me buttons use it.
