@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 399 (2026-12-23)
+- Documents page: two progress bars. "Reading" shows how far through the document she is, with words read out of the total. "Understanding" shows how many of her answers the document backs up. A line shows how many words she is looking at right now, with the start of that piece.
+
 ## Build 398 (2026-12-23)
 - Halo Academy, Brain tab: new "Documents" page. Pick a text file on the data disk (notes, a textbook, code, a story), press Learn from it, and Angel reads it a piece at a time with the teacher. A question and answer is kept only if the words of the answer are really in that piece of the document, so made-up answers are thrown away. Stop pauses it and pressing it again goes on from there. Forget it removes what she learned from that file.
 - Each document gets its own shelf (up to 12 documents). Angel searches the shelves when you ask her something and says which document the answer came from.
