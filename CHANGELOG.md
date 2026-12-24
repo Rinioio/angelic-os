@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 404 (2026-12-23)
+- Fixed a screen bug on the Teacher tab: with "Model list" open, the "Study one topic" row was drawn over the list and its buttons sat on top of the third Download button (a click there could start a study run). That row now hides while the list is open.
+
 ## Build 403 (2026-12-23)
 - Fact-check and Teacher check now show a progress bar on the Options tab, next to the Fact-check button, with the website she is asking right now (Wikipedia, Simple English Wikipedia, Wiktionary, Wikidata, Stack Exchange), the lesson number and how long is left. The Re-test page shows the same website name and how many lessons each source has backed up so far.
 

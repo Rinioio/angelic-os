@@ -1,2 +1,2 @@
-build=403
-version=0.7 (build 403, 2026-12-23)
+build=404
+version=0.7 (build 404, 2026-12-23)
