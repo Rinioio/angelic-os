@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 413 (2026-12-24)
+
+- Get texts now has batches: type a theme (like space) and press Get 12 on this theme, or press Surprise me (12) for random pages. Angel finds the pages, fetches them slowly (kind to the site), skips pages she already has and pages that are too short, keeps the start of each article (the main facts), then learns from each one in turn. A bar and messages show where she is; Stop ends it.
+- She can now keep up to 30 documents (it was 12).
+- Fixed a bug in the text cleaner that could add leftover junk to the end of a fetched page.
+
 ## Build 411 (2026-12-24)
 
 - New: Get texts (Halo Academy, Brain tab, Documents page, Get texts button). Type a topic like Mars or paste a web address and Angel downloads it, turns it into plain text (no menus, scripts or odd letters) and saves a .txt file in the downloads folder of the data disk. The new file is picked on the Documents page, ready for Learn from it. Topics come from Wikipedia or Simple English Wikipedia (a button switches). It only writes to the data disk downloads folder.
