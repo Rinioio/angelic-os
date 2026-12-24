@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 407 (2026-12-24)
+
+- Angel's own question maker now also asks "find the bug" questions (a program that subtracts instead of adds, a loop that stops one short, a comparison pointing the wrong way, a counter that starts at 1).
+- No one kind of question can fill her list any more: each kind gets a few places, and the allowance grows as the list grows, so she spreads across many kinds.
+
 ## Build 406 (2026-12-23)
 
 - Angel's own question maker now invents everyday-programming questions too, not just number puzzles: text handling, filtering and sorting lists, dictionaries, a small counter class, two functions together, recursion, adding and removing list items, counting different values, a grid diagonal, catching an error, and fizz buzz. Answers are worked out by the program, so a small teacher model is not needed to invent them. Every other question is one of these.
