@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 400 (2026-12-23)
+- Documents: besides questions and answers, the teacher now writes a short note in simple words for each piece of the document. A note is kept only when most of its words are in that piece, then it goes on the document's shelf, so Angel can answer a question about the document from the notes, in simple words, and says which document it came from. The page shows how many kept lessons are notes.
+
 ## Build 399 (2026-12-23)
 - Documents page: two progress bars. "Reading" shows how far through the document she is, with words read out of the total. "Understanding" shows how many of her answers the document backs up. A line shows how many words she is looking at right now, with the start of that piece.
 
