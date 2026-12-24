@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 415 (2026-12-24)
+
+- Get texts: you choose how many pages a batch fetches (Pages: 5, 10 or 15). The Batch and Surprise me buttons use it.
+- New option on the Get texts page: Look up a page when she can't answer a question (only when idle). When Angel could not answer a question and nobody has used the computer for 2 minutes, she picks the key words of the question, fetches one Wikipedia page about them and learns from it. At most 5 pages a day, each question is tried once, and it waits for the network.
+
 ## Build 413 (2026-12-24)
 
 - Get texts now has batches: type a theme (like space) and press Get 12 on this theme, or press Surprise me (12) for random pages. Angel finds the pages, fetches them slowly (kind to the site), skips pages she already has and pages that are too short, keeps the start of each article (the main facts), then learns from each one in turn. A bar and messages show where she is; Stop ends it.
