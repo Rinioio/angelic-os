@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 425 (2026-12-24)
+- Documents page: new Quiz her button. She is asked 20 random lessons from her documents, worded a different way, and the score is shown and saved (with the last score for comparison).
+
 ## Build 424 (2026-12-24)
 - Angel can now keep lessons from up to 100 documents (was 30). The lookup limits (files and lesson chunks) were raised to match.
 
