@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 423 (2026-12-24)
+- Progress tab: the token lines no longer overlap the drill text; the exam chart is a little tighter to make room.
+
 ## Build 421 (2026-12-24)
 - Halo Academy Progress tab now counts the teacher's tokens (what goes in and what comes out), for this start and all time, with a Reset button. Cost shows $0 because the teacher runs on your own PC. If a teacher does not report its tokens, the count is estimated.
 
