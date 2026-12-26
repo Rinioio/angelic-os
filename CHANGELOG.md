@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 434 (2026-12-25)
+- New "Trials" level at the bottom of the Questions list on the Code tab. Angel makes very hard puzzles herself (about 55 kinds: queens on a board, knapsack, cheapest roads and cables, partitions, edit distance, huge modular powers, mazes of blocked squares, egg drop, nim and more) and works out the answers.
+- A Trial is never thrown away at the first miss. The teacher gets the same puzzle again and again until a program passes it, up to 50 tries, and Stop works at any time. Each miss shows as "Trial: try N of 50".
+- Trials have their own bar and counter ("Trials 3/25") and are kept apart from the other levels.
+- Fixed: levels 10 and up (Titan, Cosmic, Infinite) now save and come back after a restart.
+
 ## Build 432 (2026-12-25)
 - Two more big coding question banks for Angel's practice. Bank 3 adds about 175 everyday question types (letters and words, sentences, money, clocks and calendars, lists, grids, rules and errors, dictionaries and classes). Bank 4 adds about 135 harder types (functions that call themselves, sorting and searching steps, bits, primes, counting ways, mazes and maps, number bases, matrices). In an offline run they produced about 40,000 different questions, all with answers worked out by the program itself.
 - A weak teacher (1.5B or smaller) now gets a much wider mix of questions at every level.
