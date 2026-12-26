@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 439 (2026-12-26)
+- Much bigger notebook for big documents: she can now read up to 2,000 files, and keep up to 200,000 notes (the number grows with the computer's free memory; small computers keep the old 20,000). She remembers up to 500 documents (was 100), and the file picker lists up to 700 files.
+- The Documents page notebook line shows the new limits and re-counts every five minutes.
+- Note: a very big notebook makes each answer slower, because she looks through all of it.
+
 ## Build 438 (2026-12-26)
 - The Documents page now shows how full her notebook is: files used out of 140 and notes used out of 20000. Green is fine, yellow from 70%, red with a warning from 90%.
 
