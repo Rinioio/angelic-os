@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 435 (2026-12-25)
+- Trials in steps. About 3 out of 5 Trials are now cut into 3 smaller versions of the same puzzle (25 kinds: knapsack, queens, edit distance, paths over a grid, coin ways, huge Fibonacci and power remainders, egg drop and more). Each step has its own answer, so each is checked by running the program.
+- A step that passes is kept as a lesson, and the next step starts from that working program, which the teacher is shown. A step that fails is retried again and again (up to 50 tries), and only that step.
+- Trials no longer ask other languages to confirm the answer, because Angel worked the answer out herself. This makes them much easier for a small teacher to pass.
+- Fixed a wrong answer in the Trial "strings of 0 and 1 with no two 1s together" (found by checking every Trial type against an independent program).
+
 ## Build 434 (2026-12-25)
 - New "Trials" level at the bottom of the Questions list on the Code tab. Angel makes very hard puzzles herself (about 55 kinds: queens on a board, knapsack, cheapest roads and cables, partitions, edit distance, huge modular powers, mazes of blocked squares, egg drop, nim and more) and works out the answers.
 - A Trial is never thrown away at the first miss. The teacher gets the same puzzle again and again until a program passes it, up to 50 tries, and Stop works at any time. Each miss shows as "Trial: try N of 50".
