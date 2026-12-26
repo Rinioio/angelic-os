@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 438 (2026-12-26)
+- The Documents page now shows how full her notebook is: files used out of 140 and notes used out of 20000. Green is fine, yellow from 70%, red with a warning from 90%.
+
 ## Build 437 (2026-12-25)
 - New "black box": every few seconds Angel saves a small note on the data disk with what she is doing and how much memory is free. If the computer restarts by itself, the next start opens a "Last stop" window that says what she was doing and the most likely reason (out of memory, a program error, or a power/hardware reset).
 - The brain-loading steps (copy, check, test new, test old) are marked in that note, so a restart while loading a brain names the step.
