@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 436 (2026-12-25)
+- Get texts can now fetch official Python and JavaScript reference pages (docs.python.org and MDN). Press the "Topics come from" button until it shows the one you want.
+- Type a word like "math" or "array", or press "Batch on this theme" or "Surprise me" to get several pages from a built-in list. Pages she already has are skipped.
+- Code examples on the pages keep their line breaks, and side menus are left out.
+- Pages are saved only to the downloads folder on the data disk, like every other Get texts page.
+
 ## Build 435 (2026-12-25)
 - Trials in steps. About 3 out of 5 Trials are now cut into 3 smaller versions of the same puzzle (25 kinds: knapsack, queens, edit distance, paths over a grid, coin ways, huge Fibonacci and power remainders, egg drop and more). Each step has its own answer, so each is checked by running the program.
 - A step that passes is kept as a lesson, and the next step starts from that working program, which the teacher is shown. A step that fails is retried again and again (up to 50 tries), and only that step.
