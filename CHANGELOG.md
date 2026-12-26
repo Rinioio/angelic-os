@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 431 (2026-12-25)
+- Two more question banks for the Code tab. About 240 kinds of questions in all, about 12,000 different questions in a test run. A second everyday bank (dictionaries, stacks, queues, ordinals, pig latin, fizz buzz, grades, interest) and a ladder of harder families for Expert and up (primes, number bases, roman numerals, 3n+1, knapsack, longest common subsequence, edit distance, N-queens, catalan, derangements, big factorials). Every answer is worked out by the program.
+
 ## Build 430 (2026-12-25)
 - Big question bank for the Code tab: about 118 kinds of everyday coding questions (words, sentences, numbers, lists, number tricks, small bug fixes), each made from fresh words, numbers and lists, with the answer worked out by the program. Over 4,000 different questions in a test run. Three out of four of Angel's own questions now come from the bank for Easy, Medium and Hard (and some at higher levels), so she no longer keeps asking things like reversing a word.
 
