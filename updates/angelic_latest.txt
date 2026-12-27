@@ -1,2 +1,2 @@
-build=441
-version=0.7 (build 441, 2026-12-27)
+build=443
+version=0.7 (build 443, 2026-12-27)
