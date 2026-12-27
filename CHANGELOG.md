@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 444 (2026-12-27)
+- Fixed: on the Coding skills page the "Fix her mistakes" button was cut off by the bottom of the window. The page is a little tighter now, so the button is fully visible.
+- Fixed: on the Brain tab the first line of text was partly hidden under the button row; it is moved down.
+- A full look through every Halo Academy tab and page found no other overlapping buttons.
+
 ## Build 443 (2026-12-27)
 - New "Graphs" page on the Brain tab: a box that shows each limit in red when it is reached (training kit 100 new lessons, full lesson lists, notebook 90%, full document shelves, flat exam scores), and four charts with the limit lines drawn: new lessons since the last kit, all lessons, notebook fullness, and exam / document quiz / brain quiz scores.
 - Her training is now written to a history file (angel_history.txt) every few minutes while something changes, and a Log line says "Limit reached: ..." the first time a limit is hit. The charts start empty and grow from this build on; the score charts use the exam and quiz files that already exist.
