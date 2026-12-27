@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 441 (2026-12-27)
+- New "Quiz file" button (Documents page): quizzes her, with her notes, on just the file picked in the File bar.
+- New "Quiz brain" button: asks the same kind of questions twice, first with her notes, then to her brain alone (notebook off), and shows both scores side by side with the last time. Load a brain first; a small untrained brain scoring low is the normal starting point.
+- Runs on a background worker so the screen stays usable; the black box marks it as a brain job.
+
 ## Build 440 (2026-12-26)
 - Fixed: the "New lessons since last kit" number dropped when a finished document was read again. The lessons were still on the shelf; only the count was reset. Now the count always matches what is on the shelf, and numbers that were already too low are corrected at start.
 - A document that changed size is read again from the start, but its lessons are kept (before, its shelf was erased).
