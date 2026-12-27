@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 445 (2026-12-27)
+- Faster notebook lookups: Angel now keeps a saved index of her notes in memory. It is rebuilt only when a document changes, and let go after a quiet couple of minutes. In a test with 300 big documents (120,000 notes) a lookup went from about 0.6 s to 0.03 s, and the notebook counter no longer re-reads every file (no more screen pauses).
+
 ## Build 444 (2026-12-27)
 - Fixed: on the Coding skills page the "Fix her mistakes" button was cut off by the bottom of the window. The page is a little tighter now, so the button is fully visible.
 - Fixed: on the Brain tab the first line of text was partly hidden under the button row; it is moved down.
