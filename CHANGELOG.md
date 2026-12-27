@@ -5,6 +5,10 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 446 (2026-12-27)
+- Copy check while reading: when a new lesson says the same thing as one already on that document's shelf (same important words in the answer, even with a reworded question), it is thrown away instead of kept.
+- New button "Remove copies" (top of the Documents page): goes through every document shelf in the background and removes copies, including the same lesson hiding on a different document's shelf. The first copy is always kept. Lesson counts and the kit counter are updated.
+
 ## Build 445 (2026-12-27)
 - Faster notebook lookups: Angel now keeps a saved index of her notes in memory. It is rebuilt only when a document changes, and let go after a quiet couple of minutes. In a test with 300 big documents (120,000 notes) a lookup went from about 0.6 s to 0.03 s, and the notebook counter no longer re-reads every file (no more screen pauses).
 
