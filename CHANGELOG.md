@@ -5,6 +5,11 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 440 (2026-12-26)
+- Fixed: the "New lessons since last kit" number dropped when a finished document was read again. The lessons were still on the shelf; only the count was reset. Now the count always matches what is on the shelf, and numbers that were already too low are corrected at start.
+- A document that changed size is read again from the start, but its lessons are kept (before, its shelf was erased).
+- Tests that read the disk right after a kill now replay the disk journal first, so they stop failing at random.
+
 ## Build 439 (2026-12-26)
 - Much bigger notebook for big documents: she can now read up to 2,000 files, and keep up to 200,000 notes (the number grows with the computer's free memory; small computers keep the old 20,000). She remembers up to 500 documents (was 100), and the file picker lists up to 700 files.
 - The Documents page notebook line shows the new limits and re-counts every five minutes.
