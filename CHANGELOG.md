@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 455 (2026-12-30)
+- Workshop: you can now type and edit the program yourself (click in the program box; arrow keys, Home, End, Delete, Tab; Ctrl+C copies the program, Ctrl+V pastes).
+- Workshop: "Answers" box under the output, so programs that ask questions (input) get answers you type, separated by commas.
+- Workshop: Back button (undo, remembers 8 earlier versions), Explain (plain-words explanation), Test it (Angel writes checks and runs them, shows passed/failed).
+- Workshop: [copy code] and [copy output] links, run time next to "What it printed", [ren] to rename a saved program, and typing in the message box searches My programs.
+
 ## Build 452 (2026-12-30)
 - Workshop: the heading of the My programs list no longer runs past the edge of the box.
 
