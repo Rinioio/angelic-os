@@ -5,6 +5,9 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 451 (2026-12-30)
+- Workshop: each saved program in the Open list now has a [run] button that opens it and runs it at once.
+
 ## Build 450 (2026-12-30)
 - Workshop upgrades: Save and Open buttons (programs are kept in the folder my_programs on the data disk; Open lists them, click one to open it, click its x twice to delete it); five starter ideas in the empty program box; a Fix it button that sends the last error back to Angel; the Thinking box can be hidden ([hide]/[show]); chat can be scrolled with ^ / v buttons when it is long; long model names are shortened (for example qwen2.5-coder-1.5b); the language, brain choice, Ideas on/off and Thinking shown/hidden are remembered between sessions.
 
