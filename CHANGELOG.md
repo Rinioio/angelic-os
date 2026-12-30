@@ -5,6 +5,12 @@ Newest first. Every OS update is a signed `angelic_update.bin` in the `updates/`
 ## Build 40 (2026-12-12)
 - **Sleep, second try:** deep sleep woke the real laptop (fans) but left the screen dark. Sleep now uses light sleep (s2idle), which keeps the screen hardware powered, and turns on wake-up for keyboards, USB and the lid. New Terminal command `sleep` (light) and `sleep deep` (the old deep sleep) so both can be compared on the laptop. Deep sleep is tested in the emulator; light sleep cannot be woken in the emulator, so it needs a real-laptop test.
 
+## Build 449 (2026-12-29)
+- Deep bug check. Fixed: the black-box file kept the data disk busy, so formatting the data disk failed ("the disk is busy") and a shutdown could end with a not-cleanly-unmounted disk. The file is now let go before an unmount and reopened after a format.
+- Fixed: with about 20 or more windows open, the last taskbar buttons ran off the edge and a stray icon was drawn over the Start button. Buttons that do not fit are now skipped and the smallest button is narrower.
+- Fixed: Gabriel could show the wrong message when picking a drive that was no longer there; the driver check could misbehave if its built-in list file was missing.
+- Every window was photographed (normal and maximized) and checked for overlaps; none found.
+
 ## Build 446 (2026-12-27)
 - Copy check while reading: when a new lesson says the same thing as one already on that document's shelf (same important words in the answer, even with a reworded question), it is thrown away instead of kept.
 - New button "Remove copies" (top of the Documents page): goes through every document shelf in the background and removes copies, including the same lesson hiding on a different document's shelf. The first copy is always kept. Lesson counts and the kit counter are updated.
